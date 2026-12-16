@@ -1,2 +1,5 @@
 node_modules/
 package-lock.json
+
+# Storefront source shared for reference only — never commit
+20261216144433-4.7.16/

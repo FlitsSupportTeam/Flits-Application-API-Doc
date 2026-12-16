@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "d6652d1a-f22f-4fab-a95b-459c3013c308",
     "name": "Flits",
-    "description": "## Flits API Documentation\n\nWelcome to the Flits API Documentation.\n\nThe Flits APIs allow merchants and developers to integrate Loyalty Programs, Store Credits, VIP Tiers, Customer Profiles, Referrals, and Wishlist functionality directly into their storefronts and applications.\n\nUsing these APIs, you can:\n\n- Retrieve customer loyalty information.\n- Manage and redeem loyalty points.\n- Manage store credits.\n- Access and update customer profile information.\n- Manage VIP tiers and customer benefits.\n- Build referral experiences.\n- Manage wishlists and wishlist analytics.\n- Track customer interactions and events.\n- Integrate Flits features into custom storefronts and applications.\n\n---\n\n## Available API Modules\n\n### Flits Loyalty\n\nThe Flits Loyalty APIs provide access to:\n\n- Reward Program APIs\n- Referral APIs\n- VIP Tier APIs\n- Store Credit APIs\n- Balance Adjustment APIs\n- Points Estimation APIs\n- Customer Profile APIs\n\nThese APIs can be used to:\n\n- Retrieve customer balances and activities.\n- Fetch store-level loyalty rules.\n- Apply loyalty points and store credits.\n- Manage customer profile information.\n- Retrieve customer benefits and VIP tiers.\n- Build referral experiences.\n- Manually add or deduct loyalty points and store credits.\n- Estimate the points a customer will earn before an order is placed.\n\n---\n\n#### Reward Program\n\nProvides APIs for:\n\n- Earn and Redeem Rules\n- Customer Available Spent Rules\n- Customer Loyalty Balance\n- Loyalty Activity\n- Applying Loyalty Points\n- Loyalty Language Content\n\n---\n\n#### Referral\n\nProvides APIs for:\n\n- Customer referral information\n- Referral rewards\n- Referral links\n- Accepting a referral invitation for an existing customer\n\n---\n\n#### VIP Tier\n\nProvides APIs for:\n\n- Customer's current tier\n- Customer benefits\n- Tier activity history\n\n---\n\n#### Store Credit\n\nProvides APIs for:\n\n- Customer store credit balance\n- Store credit activity\n- Available redemption rules\n- Applying store credits\n- Language content\n\n---\n\n#### Balance Adjustment\n\nProvides APIs for:\n\n- Manually adding loyalty points or store credits\n- Manually deducting loyalty points or store credits\n- Recording a reason and an optional expiry for the adjustment\n\n---\n\n#### Points Estimation\n\nProvides APIs for:\n\n- Estimating the loyalty points a customer will earn for an order\n- Previewing earnable points before the order is placed\n\n---\n\n#### Customer Profile\n\nProvides APIs for:\n\n- Customer profile information\n- Updating customer profile\n- Managing birthdate information\n\n---\n\n### Flits Wishlist\n\nProvides APIs for:\n\n- Adding products to wishlist\n- Removing products from wishlist\n- Retrieving wishlist data\n- Linking guest wishlists\n- Analytics event tracking\n- Creating and managing wishlist collections\n- Sharing a wishlist, a collection, or a selection of items\n- Collection-scoped item queries with filtering, sorting and pagination\n- Saving items for later (Save for Later)\n\n---\n\n#### Wishlist Core\n\nProvides APIs for:\n\n- Add to Wishlist\n- Remove from Wishlist\n- Get Wishlist Data\n- Link Guest to Shopify Customer\n\n---\n\n#### Analytics Events\n\nProvides APIs for:\n\n- Wishlist Button Click\n- Add to Cart\n\n---\n\n#### Save for Later\n\nProvides APIs for:\n\n- Saving cart or product items for later (reuses the wishlist endpoints with `wishlist_type: \"save_for_later\"`)\n- Reading and counting saved items\n- Removing saved items (single and bulk)\n- Moving saved items back to the cart\n- Save-for-Later analytics\n\n---\n\n#### Wishlist Share and Manage Collections\n\nProvides APIs for:\n\n- Adding and removing wishlist items, including within collections\n- Creating, renaming, deleting, moving and duplicating collections\n- Sharing the whole wishlist, a single collection, or a custom selection of items\n- Shared-page visitor reads and interaction tracking\n- Collection-scoped item queries with filtering, sorting, search and cursor pagination\n\n---\n\n## Authentication\n\nMost Flits APIs require:\n\n- `storeID`\n- `customerID`\n- `flits_token`\n\nWishlist APIs additionally require:\n\n- `merchant_id`\n- JWT Bearer Token\n\n---\n\n## Environment Variables\n\nThe documentation supports global environment variables.\n\nMerchants can configure variables such as:\n\n- `{{base_url}}`\n- `{{storeID}}`\n- `{{customerID}}`\n- `{{flits_token}}`\n- Wishlist variables\n\nand use them directly inside Try It and code examples.\n\n---\n\n## Real Response Examples\n\nThe documentation includes:\n\n- Real response examples\n- Multiple status examples\n- Error responses\n- Validation responses\n- Business logic responses\n\n---\n\n## Try It Feature\n\nEvery supported API includes:\n\n- cURL examples\n- JavaScript examples\n- PHP examples\n- Python examples\n- Interactive Try It functionality",
+    "description": "## Flits API Documentation\n\nWelcome to the Flits API Documentation.\n\nThe Flits APIs allow merchants and developers to integrate Loyalty Programs, Store Credits, VIP Tiers, Customer Profiles, Referrals, and Wishlist functionality directly into their storefronts and applications.\n\nUsing these APIs, you can:\n\n- Retrieve customer loyalty information.\n- Manage and redeem loyalty points.\n- Manage store credits.\n- Access and update customer profile information.\n- Manage VIP tiers and customer benefits.\n- Build referral experiences.\n- Manage wishlists and wishlist analytics.\n- Track customer interactions and events.\n- Integrate Flits features into custom storefronts and applications.\n\n---\n\n## Available API Modules\n\n### Flits Loyalty\n\nThe Flits Loyalty APIs provide access to:\n\n- Reward Program APIs\n- Referral APIs\n- VIP Tier APIs\n- Store Credit APIs\n- Balance Adjustment APIs\n- Points Estimation APIs\n- Customer Profile APIs\n- Special Dates APIs\n\nThese APIs can be used to:\n\n- Retrieve customer balances and activities.\n- Fetch store-level loyalty rules.\n- Apply loyalty points and store credits.\n- Manage customer profile information.\n- Retrieve customer benefits and VIP tiers.\n- Build referral experiences.\n- Manually add or deduct loyalty points and store credits.\n- Estimate the points a customer will earn before an order is placed.\n\n---\n\n#### Reward Program\n\nProvides APIs for:\n\n- Earn and Redeem Rules\n- Customer Available Spent Rules\n- Customer Loyalty Balance\n- Loyalty Activity\n- Applying Loyalty Points\n- Loyalty Language Content\n\n---\n\n#### Referral\n\nProvides APIs for:\n\n- Customer referral information\n- Referral rewards\n- Referral links\n- Accepting a referral invitation for an existing customer\n\n---\n\n#### VIP Tier\n\nProvides APIs for:\n\n- Customer's current tier\n- Customer benefits\n- Tier activity history\n\n---\n\n#### Store Credit\n\nProvides APIs for:\n\n- Customer store credit balance\n- Store credit activity\n- Available redemption rules\n- Applying store credits\n- Language content\n\n---\n\n#### Balance Adjustment\n\nProvides APIs for:\n\n- Manually adding loyalty points or store credits\n- Manually deducting loyalty points or store credits\n- Recording a reason and an optional expiry for the adjustment\n\n---\n\n#### Points Estimation\n\nProvides APIs for:\n\n- Estimating the loyalty points a customer will earn for an order\n- Previewing earnable points before the order is placed\n\n---\n\n#### Customer Profile\n\nProvides APIs for:\n\n- Customer profile information\n- Updating customer profile\n- Managing birthdate information\n\n---\n\n#### Special Dates\n\nProvides APIs for:\n\n- Listing the special date fields (anniversary, baby due date, etc.) and the customer's saved dates\n- Saving or updating a customer's special date, which credits the merchant's special date rewards\n\n---\n\n### Flits Wishlist\n\nProvides APIs for:\n\n- Adding products to wishlist\n- Removing products from wishlist\n- Retrieving wishlist data\n- Linking guest wishlists\n- Analytics event tracking\n- Creating and managing wishlist collections\n- Sharing a wishlist, a collection, or a selection of items\n- Collection-scoped item queries with filtering, sorting and pagination\n- Saving items for later (Save for Later)\n\n---\n\n#### Wishlist Core\n\nProvides APIs for:\n\n- Add to Wishlist\n- Remove from Wishlist\n- Get Wishlist Data\n- Link Guest to Shopify Customer\n\n---\n\n#### Analytics Events\n\nProvides APIs for:\n\n- Wishlist Button Click\n- Add to Cart\n\n---\n\n#### Save for Later\n\nProvides APIs for:\n\n- Saving cart or product items for later (reuses the wishlist endpoints with `wishlist_type: \"save_for_later\"`)\n- Reading and counting saved items\n- Removing saved items (single and bulk)\n- Moving saved items back to the cart\n- Save-for-Later analytics\n\n---\n\n#### Wishlist Share and Manage Collections\n\nProvides APIs for:\n\n- Adding and removing wishlist items, including within collections\n- Creating, renaming, deleting, moving and duplicating collections\n- Sharing the whole wishlist, a single collection, or a custom selection of items\n- Shared-page visitor reads and interaction tracking\n- Collection-scoped item queries with filtering, sorting, search and cursor pagination\n\n---\n\n## Authentication\n\nMost Flits APIs require:\n\n- `storeID`\n- `customerID`\n- `flits_token`\n\nWishlist APIs additionally require:\n\n- `merchant_id`\n- JWT Bearer Token\n\n---\n\n## Environment Variables\n\nThe documentation supports global environment variables.\n\nMerchants can configure variables such as:\n\n- `{{base_url}}`\n- `{{storeID}}`\n- `{{customerID}}`\n- `{{flits_token}}`\n- Wishlist variables\n\nand use them directly inside Try It and code examples.\n\n---\n\n## Real Response Examples\n\nThe documentation includes:\n\n- Real response examples\n- Multiple status examples\n- Error responses\n- Validation responses\n- Business logic responses\n\n---\n\n## Try It Feature\n\nEvery supported API includes:\n\n- cURL examples\n- JavaScript examples\n- PHP examples\n- Python examples\n- Interactive Try It functionality",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "51481374",
     "_collection_link": "https://go.postman.co/collection/51481374-d6652d1a-f22f-4fab-a95b-459c3013c308?source=collection_link"
@@ -31,7 +31,7 @@
                       }
                     ],
                     "url": {
-                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/get_rule?version=loyalty_update&token={{flits_token}}",
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/get_rule?version=loyalty_update&token={{flits_token}}&special_dates=1",
                       "host": [
                         "{{base_url}}"
                       ],
@@ -50,10 +50,15 @@
                           "key": "token",
                           "value": "{{flits_token}}",
                           "description": "Your Flits API token"
+                        },
+                        {
+                          "key": "special_dates",
+                          "value": "1",
+                          "description": "Optional. Send 1 to include Special Date rules"
                         }
                       ]
                     },
-                    "description": "## Get Earn & Redeem Rules\n\nFetches the active loyalty earn and redeem rules configured for the store. Use this endpoint to display how customers can earn loyalty points (e.g., on purchases, birthdays, referrals) and how they can redeem them for discounts.\n\n> **Store-level API** — Returns your store's current Earn & Redeem Rules configuration. These rules apply to all customers and are not filtered by individual points balance or cart.\n>\n> To get the redemption rules currently available to a specific customer based on their points and cart, use [Get Customer Available Spent Rule](#get-customer-available-spent-rule).\n\n---\n\n### Authentication\n\nPass the Flits token as a query parameter:  \n| Parameter | Type | Required | Description |  \n|---|---|---|---|  \n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Query Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `version` | string | ✅ Yes | API version flag. Use `loyalty_update` for the latest rule schema |\n\n---\n\n### Request Body\n\nThis is a POST request. Send an empty body or include any additional filters as required by your store configuration.\n\n---\n\n### Response\n\n**200 OK** — Returns a list of earn rules and redeem rules with point values and descriptions.\n\n**400 Bad Request** — Returned when a required parameter (e.g., `version`) is missing or invalid.\n\n**401 Unauthorized** — Returned when the `token` is missing or invalid.\n\n**404 Not Found** — Returned when the `customerID` or `storeID` does not exist.\n\n**500 Internal Server Error** — An unexpected error occurred on the server. Retry after some time.\n\n---\n\n> [!IMPORTANT] Reward values are returned ×100\n> All points, store credits, and other reward amounts come back as **100×-multiplied integers**. Divide the response value by 100 before showing it to a customer.\n> Example: `257400` in the response means `2574`.\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/get_rule?version=loyalty_update&token={{flits_token}}' \\\n--header 'Accept: application/json' \\\n--header 'Content-Type: application/json' \\\n--data '{}'\n\n ```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/get_rule?version=loyalty_update&token=${token}`;\nconst response = await fetch(url, {\n  method: 'POST',\n  headers: {\n    'Accept': 'application/json',\n    'Content-Type': 'application/json'\n  },\n  body: JSON.stringify({})\n});\nconst data = await response.json();\nconsole.log(data);\n\n ```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/get_rule\"\nparams = {\n    'version': 'loyalty_update',\n    'token': token\n}\nresponse = requests.post(\n    url,\n    params=params,\n    json={},\n    headers={'Accept': 'application/json'}\n)\ndata = response.json()\nprint(data)\n\n ```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/get_rule?\"\n     . http_build_query(['version' => 'loyalty_update', 'token' => $token]);\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_POST, true);\ncurl_setopt($ch, CURLOPT_POSTFIELDS, json_encode([]));\ncurl_setopt($ch, CURLOPT_HTTPHEADER, [\n    'Accept: application/json',\n    'Content-Type: application/json'\n]);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n\n ```\n\n### Ruby (Net::HTTP)\n\n```ruby\nrequire 'net/http'\nrequire 'json'\nrequire 'uri'\nstore_id = ENV['STORE_ID']\ncustomer_id = ENV['CUSTOMER_ID']\ntoken = ENV['FLITS_TOKEN']\nuri = URI(\"https://app.getflits.com/api/1/#{store_id}/#{customer_id}/get_rule\")\nuri.query = URI.encode_www_form(version: 'loyalty_update', token: token)\nhttp = Net::HTTP.new(uri.host, uri.port)\nhttp.use_ssl = true\nrequest = Net::HTTP::Post.new(uri)\nrequest['Accept'] = 'application/json'\nrequest['Content-Type'] = 'application/json'\nrequest.body = {}.to_json\nresponse = http.request(request)\ndata = JSON.parse(response.body)\nputs data\n\n ```"
+                    "description": "## Get Earn & Redeem Rules\n\nFetches the active loyalty earn and redeem rules configured for the store. Use this endpoint to display how customers can earn loyalty points (e.g., on purchases, birthdays, referrals) and how they can redeem them for discounts.\n\n> **Store-level API** — Returns your store's current Earn & Redeem Rules configuration. These rules apply to all customers and are not filtered by individual points balance or cart.\n>\n> To get the redemption rules currently available to a specific customer based on their points and cart, use [Get Customer Available Spent Rule](#get-customer-available-spent-rule).\n\n---\n\n### Authentication\n\nPass the Flits token as a query parameter:  \n| Parameter | Type | Required | Description |  \n|---|---|---|---|  \n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Query Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `version` | string | ✅ Yes | API version flag. Use `loyalty_update` for the latest rule schema |\n| `special_dates` | string | ❌ No | Send `1` to include Special Date rules. See **Special Date Rules** below |\n\n---\n\n### Request Body\n\nThis is a POST request. Send an empty body or include any additional filters as required by your store configuration.\n\n---\n\n### Response\n\n**200 OK** — Returns a list of earn rules and redeem rules with point values and descriptions.\n\n**400 Bad Request** — Returned when a required parameter (e.g., `version`) is missing or invalid.\n\n**401 Unauthorized** — Returned when the `token` is missing or invalid.\n\n**404 Not Found** — Returned when the `customerID` or `storeID` does not exist.\n\n**500 Internal Server Error** — An unexpected error occurred on the server. Retry after some time.\n\n---\n\n> [!IMPORTANT] Reward values are returned ×100\n> All points, store credits, and other reward amounts come back as **100×-multiplied integers**. Divide the response value by 100 before showing it to a customer.\n> Example: `257400` in the response means `2574`.\n\n---\n\n### Special Date Rules\n\nAdd the optional query parameter **`special_dates=1`** to also get the store's [Special Dates](#special-dates) rewards (for example *Anniversary*). Without it, special date rules are left out of the response.\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `special_dates` | string | ❌ No | Send `1` to include special date rules |\n\nEach special date field comes back as one rule in `rules.all_rules_data`, with `module_on` set to `special_date_{field_id}` and two extra objects:\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `special_date.kind` | string | Always `on_date` — the reward credited on the saved date |\n| `special_date.field_id` | integer | The field's `id` — the same as in [Get Special Dates](#get-special-dates) |\n| `special_date.label` | string | Field name set by the merchant, e.g. `Anniversary` |\n| `special_date.reward_type` | string | `recurring` (every year on the date) or `one_time` (only once) |\n| `credits` | integer | Points for the reward on the date (×100) |\n| `add_reward.credits` | integer | Points for **adding** the date (×100). Only present while the store pays an **On add** reward **and** the customer has not saved this date yet |\n| `is_earned` | boolean | Whether the customer has already earned this reward |\n\nExample special date rule (excerpt from `rules.all_rules_data`):\n\n```json\n{\n  \"rule_id\": 55,\n  \"credits\": 2000,\n  \"column_value\": \"55\",\n  \"module_on\": \"special_date_55\",\n  \"tab_to_append\": \"flits_earning_rules\",\n  \"is_earned\": false,\n  \"rule_type\": \"earning\",\n  \"expires_in\": -1,\n  \"special_date\": {\n    \"kind\": \"on_date\",\n    \"field_id\": 55,\n    \"label\": \"Anniversary\",\n    \"reward_type\": \"recurring\"\n  },\n  \"add_reward\": {\n    \"credits\": 1000\n  }\n}\n```\n\nHere the customer earns **20 points** every year on their anniversary (`2000 ÷ 100`) and **10 points** for adding the date (`1000 ÷ 100`).\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/get_rule?version=loyalty_update&token={{flits_token}}' \\\n--header 'Accept: application/json' \\\n--header 'Content-Type: application/json' \\\n--data '{}'\n\n ```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/get_rule?version=loyalty_update&token=${token}`;\nconst response = await fetch(url, {\n  method: 'POST',\n  headers: {\n    'Accept': 'application/json',\n    'Content-Type': 'application/json'\n  },\n  body: JSON.stringify({})\n});\nconst data = await response.json();\nconsole.log(data);\n\n ```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/get_rule\"\nparams = {\n    'version': 'loyalty_update',\n    'token': token\n}\nresponse = requests.post(\n    url,\n    params=params,\n    json={},\n    headers={'Accept': 'application/json'}\n)\ndata = response.json()\nprint(data)\n\n ```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/get_rule?\"\n     . http_build_query(['version' => 'loyalty_update', 'token' => $token]);\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_POST, true);\ncurl_setopt($ch, CURLOPT_POSTFIELDS, json_encode([]));\ncurl_setopt($ch, CURLOPT_HTTPHEADER, [\n    'Accept: application/json',\n    'Content-Type: application/json'\n]);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n\n ```\n\n### Ruby (Net::HTTP)\n\n```ruby\nrequire 'net/http'\nrequire 'json'\nrequire 'uri'\nstore_id = ENV['STORE_ID']\ncustomer_id = ENV['CUSTOMER_ID']\ntoken = ENV['FLITS_TOKEN']\nuri = URI(\"https://app.getflits.com/api/1/#{store_id}/#{customer_id}/get_rule\")\nuri.query = URI.encode_www_form(version: 'loyalty_update', token: token)\nhttp = Net::HTTP.new(uri.host, uri.port)\nhttp.use_ssl = true\nrequest = Net::HTTP::Post.new(uri)\nrequest['Accept'] = 'application/json'\nrequest['Content-Type'] = 'application/json'\nrequest.body = {}.to_json\nresponse = http.request(request)\ndata = JSON.parse(response.body)\nputs data\n\n ```"
                   },
                   "response": [
                     {
@@ -103,6 +108,59 @@
                       ],
                       "cookie": [],
                       "body": "{\n  \"rules\": {\n    \"all_rules_data\": [\n      {\n        \"rule_id\": 1,\n        \"is_fixed\": 1,\n        \"credits\": 10000,\n        \"column_value\": \"1\",\n        \"module_on\": \"register\",\n        \"title\": \"register_rule_title\",\n        \"description\": \"register_rule_description\",\n        \"image\": \"<base64-encoded-svg>\",\n        \"tab_to_append\": \"flits_earning_rules\",\n        \"relation\": \"==\",\n        \"is_default_rule\": true,\n        \"is_earned\": true,\n        \"avails\": [],\n        \"rule_type\": \"earning\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null\n      },\n      {\n        \"rule_id\": 2,\n        \"is_fixed\": 1,\n        \"credits\": 5000,\n        \"column_value\": \"1\",\n        \"module_on\": \"subscribe\",\n        \"title\": \"subscribe_rule_title\",\n        \"description\": \"subscribe_rule_description\",\n        \"image\": \"<base64-encoded-svg>\",\n        \"tab_to_append\": \"flits_earning_rules\",\n        \"relation\": \"==\",\n        \"is_default_rule\": true,\n        \"is_earned\": true,\n        \"avails\": [],\n        \"rule_type\": \"earning\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null\n      },\n      {\n        \"rule_id\": 5,\n        \"is_fixed\": 0,\n        \"credits\": 5000,\n        \"column_value\": \"1:-1\",\n        \"module_on\": \"cart\",\n        \"title\": \"spent_on_cart_rule_title\",\n        \"description\": \"spent_on_cart_rule_description\",\n        \"image\": \"<base64-encoded-svg>\",\n        \"tab_to_append\": \"flits_spent_rules\",\n        \"relation\": \"between\",\n        \"is_default_rule\": true,\n        \"is_earned\": false,\n        \"avails\": [],\n        \"rule_type\": \"spent\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null\n      },\n      {\n        \"rule_id\": 7,\n        \"is_fixed\": 1,\n        \"credits\": 10000,\n        \"column_value\": \"-1\",\n        \"module_on\": \"birthdate\",\n        \"title\": \"birthdate_rule_title\",\n        \"description\": \"birthdate_rule_description\",\n        \"image\": \"<base64-encoded-svg>\",\n        \"tab_to_append\": \"flits_earning_rules\",\n        \"relation\": \"==\",\n        \"is_default_rule\": true,\n        \"is_earned\": false,\n        \"avails\": {\n          \"WHEN\": \"on_birthday\",\n          \"OFFSET_DAYS\": \"0\",\n          \"EXPIRE_DAY_AFTER_BIRTHDAY\": \"none\"\n        },\n        \"rule_type\": \"earning\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null\n      },\n      {\n        \"rule_id\": 10,\n        \"is_fixed\": 1,\n        \"credits\": 15000,\n        \"column_value\": \"-1\",\n        \"module_on\": \"referrer_friend\",\n        \"title\": \"referrer_friend_title\",\n        \"description\": \"referrer_friend_description\",\n        \"image\": \"<base64-encoded-svg>\",\n        \"tab_to_append\": \"flits_earning_rules\",\n        \"relation\": \"==\",\n        \"is_default_rule\": true,\n        \"is_earned\": false,\n        \"avails\": [],\n        \"rule_type\": \"earning\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null\n      }\n    ]\n  }\n}"
+                    },
+                    {
+                      "name": "200 OK — Special Date Rule (excerpt)",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": ""
+                        },
+                        "url": {
+                          "raw": "{{base_url}}/{{storeID}}/{{customerID}}/get_rule?version=loyalty_update&token={{flits_token}}&special_dates=1",
+                          "host": [
+                            "{{base_url}}"
+                          ],
+                          "path": [
+                            "{{storeID}}",
+                            "{{customerID}}",
+                            "get_rule"
+                          ],
+                          "query": [
+                            {
+                              "key": "version",
+                              "value": "{{loyalty_version}}"
+                            },
+                            {
+                              "key": "token",
+                              "value": "{{flits_token}}"
+                            },
+                            {
+                              "key": "special_dates",
+                              "value": "1",
+                              "description": "Optional. Send 1 to include Special Date rules"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"rules\": {\n    \"all_rules_data\": [\n      {\n        \"rule_id\": 55,\n        \"is_fixed\": 1,\n        \"credits\": 2000,\n        \"column_value\": \"55\",\n        \"module_on\": \"special_date_55\",\n        \"title\": \"\",\n        \"description\": \"\",\n        \"image\": \"\",\n        \"icon\": null,\n        \"tab_to_append\": \"flits_earning_rules\",\n        \"relation\": \"==\",\n        \"is_default_rule\": true,\n        \"is_earned\": false,\n        \"avails\": {\n          \"DATE_LABEL\": \"Anniversary\",\n          \"FIELD_ENABLED\": \"1\",\n          \"ALLOWED_DATES\": \"any\",\n          \"ALLOW_CUSTOMER_EDIT\": \"1\",\n          \"DATE_REWARD_TYPE\": \"recurring\",\n          \"ON_ADD_ENABLED\": \"1\",\n          \"WHEN\": \"on_date\",\n          \"OFFSET_DAYS\": \"0\",\n          \"ONE_TIME\": \"0\",\n          \"RESTRICTIONS_ENABLED\": \"0\"\n        },\n        \"rule_type\": \"earning\",\n        \"expires_in\": -1,\n        \"vip_tier_id\": null,\n        \"special_date\": {\n          \"kind\": \"on_date\",\n          \"field_id\": 55,\n          \"label\": \"Anniversary\",\n          \"reward_type\": \"recurring\"\n        },\n        \"add_reward\": {\n          \"credits\": 1000\n        }\n      }\n    ]\n  }\n}"
                     },
                     {
                       "name": "401 Unauthorized",
@@ -642,7 +700,7 @@
                     }
                   ]
                 },
-                "description": "## Get Customer Points Balance\n\nRetrieves the customer’s current **loyalty points balance** earned through the Reward Program. Use this endpoint to display a customer’s available points on their account dashboard, rewards widget, or at checkout.\n\n---\n\n### Authentication\n\nPass the Flits token as a query parameter:  \n| Parameter | Type | Required | Description |  \n|---|---|---|---|  \n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Path Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `storeID` | string | ✅ Yes | Unique identifier of your Flits store |\n| `customerID` | string | ✅ Yes | Unique identifier of the customer |\n\n---\n\n### Response\n\n**200 OK** — Returns the customer’s loyalty points balance, including its currency equivalent.\n\n**400 Bad Request** — Returned when a required parameter (e.g., `token`) is missing or invalid.\n\n**401 Unauthorized** — Returned when the `token` is missing or invalid.\n\n**404 Not Found** — Returned when the `customerID` does not exist.\n\n**500 Internal Server Error** — An unexpected error occurred on the server. Retry after some time.\n\n---\n\n> [!IMPORTANT] Reward values are returned ×100\n> All points, store credits, and other reward amounts come back as **100×-multiplied integers**. Divide the response value by 100 before showing it to a customer.\n> Example: `257400` in the response means `2574`.\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/credit/get_credit?token={{flits_token}}' \\\n--header 'Accept: application/json'\n\n ```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/credit/get_credit?token=${token}`;\nconst response = await fetch(url, {\n  method: 'GET',\n  headers: {\n    'Accept': 'application/json'\n  }\n});\nconst data = await response.json();\nconsole.log(data);\n\n ```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/credit/get_credit\"\nparams = {'token': token}\nresponse = requests.get(url, params=params, headers={'Accept': 'application/json'})\ndata = response.json()\nprint(data)\n\n ```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/credit/get_credit?\"\n     . http_build_query(['token' => $token]);\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_HTTPHEADER, ['Accept: application/json']);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n\n ```\n\n### Ruby (Net::HTTP)\n\n```ruby\nrequire 'net/http'\nrequire 'json'\nrequire 'uri'\nstore_id = ENV['STORE_ID']\ncustomer_id = ENV['CUSTOMER_ID']\ntoken = ENV['FLITS_TOKEN']\nuri = URI(\"https://app.getflits.com/api/1/#{store_id}/#{customer_id}/credit/get_credit\")\nuri.query = URI.encode_www_form(token: token)\nresponse = Net::HTTP.get_response(uri)\ndata = JSON.parse(response.body)\nputs data\n\n ```"
+                "description": "## Get Customer Points Balance\n\nRetrieves the customer’s current **loyalty points balance** earned through the Reward Program. Use this endpoint to display a customer’s available points on their account dashboard, rewards widget, or at checkout.\n\n---\n\n### Authentication\n\nPass the Flits token as a query parameter:  \n| Parameter | Type | Required | Description |  \n|---|---|---|---|  \n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Path Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `storeID` | string | ✅ Yes | Unique identifier of your Flits store |\n| `customerID` | string | ✅ Yes | Unique identifier of the customer |\n\n---\n\n### Response\n\n**200 OK** — Returns the customer’s loyalty points balance, including its currency equivalent.\n\n**400 Bad Request** — Returned when a required parameter (e.g., `token`) is missing or invalid.\n\n**401 Unauthorized** — Returned when the `token` is missing or invalid.\n\n**404 Not Found** — Returned when the `customerID` does not exist.\n\n**500 Internal Server Error** — An unexpected error occurred on the server. Retry after some time.\n\n---\n\n> [!IMPORTANT] Reward values are returned ×100\n> All points, store credits, and other reward amounts come back as **100×-multiplied integers**. Divide the response value by 100 before showing it to a customer.\n> Example: `257400` in the response means `2574`.\n\n---\n\n### Special Dates in the Response\n\nWhen the store has [Special Dates](#special-dates) set up, the response also includes a top-level **`special_dates`** array with the customer's saved dates. Each item has the same fields as in [Get Special Dates](#get-special-dates) (`id`, `label`, `allowed_dates`, `allow_customer_edit`, `date`, `can_edit`, `today`, `min_date`, `max_date`).\n\n```json\n\"special_dates\": [\n  {\n    \"id\": 55,\n    \"label\": \"Anniversary\",\n    \"allowed_dates\": \"any\",\n    \"allow_customer_edit\": true,\n    \"date\": \"2015-06-21\",\n    \"can_edit\": true,\n    \"today\": \"2026-12-16\",\n    \"min_date\": null,\n    \"max_date\": null\n  }\n]\n```\n\nIf you already call this API, you can read the customer's special dates from here instead of calling [Get Special Dates](#get-special-dates) separately.\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/credit/get_credit?token={{flits_token}}' \\\n--header 'Accept: application/json'\n\n ```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/credit/get_credit?token=${token}`;\nconst response = await fetch(url, {\n  method: 'GET',\n  headers: {\n    'Accept': 'application/json'\n  }\n});\nconst data = await response.json();\nconsole.log(data);\n\n ```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/credit/get_credit\"\nparams = {'token': token}\nresponse = requests.get(url, params=params, headers={'Accept': 'application/json'})\ndata = response.json()\nprint(data)\n\n ```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/credit/get_credit?\"\n     . http_build_query(['token' => $token]);\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_HTTPHEADER, ['Accept: application/json']);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n\n ```\n\n### Ruby (Net::HTTP)\n\n```ruby\nrequire 'net/http'\nrequire 'json'\nrequire 'uri'\nstore_id = ENV['STORE_ID']\ncustomer_id = ENV['CUSTOMER_ID']\ntoken = ENV['FLITS_TOKEN']\nuri = URI(\"https://app.getflits.com/api/1/#{store_id}/#{customer_id}/credit/get_credit\")\nuri.query = URI.encode_www_form(token: token)\nresponse = Net::HTTP.get_response(uri)\ndata = JSON.parse(response.body)\nputs data\n\n ```"
               },
               "response": [
                 {
@@ -679,7 +737,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"status\": true,\n  \"customer\": {\n    \"id\": 4,\n    \"customer_id\": 6789012345678,\n    \"name\": \"James Grey\",\n    \"email\": \"james@getflits.com\",\n    \"is_from_shopify\": 1,\n    \"is_from_mailchimp\": 0,\n    \"accepts_marketing\": 1,\n    \"is_subscriber\": 1,\n    \"state\": \"enabled\",\n    \"phone\": \"+918980219496\",\n    \"birthdate\": \"2023-10-18\",\n    \"gender\": \"male\",\n    \"credits\": 1743597,\n    \"points\": 0,\n    \"is_register_given\": 1,\n    \"is_subscriber_given\": 1,\n    \"is_first_order_given\": 1,\n    \"referral_code\": \"2zpe1vqhn\",\n    \"refer_by\": null,\n    \"verified_email\": 0,\n    \"orders_count\": 62,\n    \"total_spent\": 180614.92,\n    \"shopify_orders_count\": 90,\n    \"shopify_total_spent\": 212257.05,\n    \"last_order_id\": 7253676392667,\n    \"last_order_name\": \"#1197\",\n    \"last_order_created_at\": \"2025-09-20 16:18:11\",\n    \"currency\": \"INR\",\n    \"note\": \"\",\n    \"total_spent_credits\": -2233459,\n    \"total_spent_refund_credits\": -702806,\n    \"refund_credits\": 10200,\n    \"promotional_credits\": 0,\n    \"accepts_marketing_updated_at\": \"2026-06-07 02:59:50\",\n    \"marketing_opt_in_level\": \"single_opt_in\",\n    \"last_synced_at\": \"2026-06-23 17:21:58\",\n    \"created_at\": \"2025-06-04T12:36:55.000000Z\",\n    \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n    \"total_earned_credits\": 3977056,\n    \"created_at_human\": \"1 year ago\",\n    \"version\": 35,\n    \"credit_log\": [\n      {\n        \"id\": 286,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": 139246,\n        \"comment\": \"Points on order #1197\",\n        \"rule_id\": 50,\n        \"column_value\": \"1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1743597,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253676392667\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:22:08\",\n        \"spent_in_pos\": false,\n        \"metafields\": []\n      },\n      {\n        \"id\": 284,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": -47498,\n        \"comment\": \"Spent on Order #1196 (Cart value)\",\n        \"rule_id\": 5,\n        \"column_value\": \"-1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1465105,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253674361051\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:20:37.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:20:37\",\n        \"spent_in_pos\": false,\n        \"metafields\": []\n      }\n    ],\n    \"vip_tier\": {\n      \"id\": 1,\n      \"customer_id\": 4,\n      \"vip_tier_id\": 26,\n      \"is_admin_adjusted\": false,\n      \"is_customer_excluded\": false,\n      \"note\": null,\n      \"cycle_total_spent\": \"156422.01\",\n      \"cycle_total_orders\": 45,\n      \"cycle_total_points_earned\": \"20913.37\",\n      \"vip_tier_achieved_at\": \"2026-06-18T12:37:44.000000Z\",\n      \"vip_tier_expire_at\": null,\n      \"vip_tier_perks_provisioned\": true,\n      \"created_at\": \"2026-06-18T12:37:44.000000Z\",\n      \"updated_at\": \"2026-06-23T17:23:14.000000Z\",\n      \"vip_tier_name\": \"Gold\"\n    },\n    \"earned_credits\": [\n      {\n        \"id\": 286,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": 139246,\n        \"comment\": \"Points on order #1197\",\n        \"rule_id\": 50,\n        \"column_value\": \"1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1743597,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253676392667\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:22:08\",\n        \"spent_in_pos\": false\n      }\n    ],\n    \"spent_credits\": [\n      {\n        \"id\": 284,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": -47498,\n        \"comment\": \"Spent on Order #1196 (Cart value)\",\n        \"rule_id\": 5,\n        \"column_value\": \"-1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1465105,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253674361051\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:20:37.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:20:37\",\n        \"spent_in_pos\": false\n      }\n    ]\n  },\n  \"customer_vip_tier\": {\n    \"id\": 1,\n    \"customer_id\": 4,\n    \"vip_tier_id\": 26,\n    \"is_admin_adjusted\": false,\n    \"is_customer_excluded\": false,\n    \"note\": null,\n    \"cycle_total_spent\": \"156422.01\",\n    \"cycle_total_orders\": 45,\n    \"cycle_total_points_earned\": \"20913.37\",\n    \"vip_tier_achieved_at\": \"2026-06-18T12:37:44.000000Z\",\n    \"vip_tier_expire_at\": null,\n    \"vip_tier_perks_provisioned\": true,\n    \"created_at\": \"2026-06-18T12:37:44.000000Z\",\n    \"updated_at\": \"2026-06-23T17:23:14.000000Z\",\n    \"vip_tier_name\": \"Gold\",\n    \"tier_name\": \"Gold\",\n    \"tier_logo\": \"https://cdn.shopify.com/s/files/1/0030/7491/6461/files/vip_tier_default_icon_bronze.svg?v=1777965852\"\n  }\n}"
+                  "body": "{\n  \"status\": true,\n  \"customer\": {\n    \"id\": 4,\n    \"customer_id\": 6789012345678,\n    \"name\": \"James Grey\",\n    \"email\": \"james@getflits.com\",\n    \"is_from_shopify\": 1,\n    \"is_from_mailchimp\": 0,\n    \"accepts_marketing\": 1,\n    \"is_subscriber\": 1,\n    \"state\": \"enabled\",\n    \"phone\": \"+918980219496\",\n    \"birthdate\": \"2023-10-18\",\n    \"gender\": \"male\",\n    \"credits\": 1743597,\n    \"points\": 0,\n    \"is_register_given\": 1,\n    \"is_subscriber_given\": 1,\n    \"is_first_order_given\": 1,\n    \"referral_code\": \"2zpe1vqhn\",\n    \"refer_by\": null,\n    \"verified_email\": 0,\n    \"orders_count\": 62,\n    \"total_spent\": 180614.92,\n    \"shopify_orders_count\": 90,\n    \"shopify_total_spent\": 212257.05,\n    \"last_order_id\": 7253676392667,\n    \"last_order_name\": \"#1197\",\n    \"last_order_created_at\": \"2025-09-20 16:18:11\",\n    \"currency\": \"INR\",\n    \"note\": \"\",\n    \"total_spent_credits\": -2233459,\n    \"total_spent_refund_credits\": -702806,\n    \"refund_credits\": 10200,\n    \"promotional_credits\": 0,\n    \"accepts_marketing_updated_at\": \"2026-06-07 02:59:50\",\n    \"marketing_opt_in_level\": \"single_opt_in\",\n    \"last_synced_at\": \"2026-06-23 17:21:58\",\n    \"created_at\": \"2025-06-04T12:36:55.000000Z\",\n    \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n    \"total_earned_credits\": 3977056,\n    \"created_at_human\": \"1 year ago\",\n    \"version\": 35,\n    \"credit_log\": [\n      {\n        \"id\": 286,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": 139246,\n        \"comment\": \"Points on order #1197\",\n        \"rule_id\": 50,\n        \"column_value\": \"1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1743597,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253676392667\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:22:08\",\n        \"spent_in_pos\": false,\n        \"metafields\": []\n      },\n      {\n        \"id\": 284,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": -47498,\n        \"comment\": \"Spent on Order #1196 (Cart value)\",\n        \"rule_id\": 5,\n        \"column_value\": \"-1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1465105,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253674361051\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:20:37.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:20:37\",\n        \"spent_in_pos\": false,\n        \"metafields\": []\n      }\n    ],\n    \"vip_tier\": {\n      \"id\": 1,\n      \"customer_id\": 4,\n      \"vip_tier_id\": 26,\n      \"is_admin_adjusted\": false,\n      \"is_customer_excluded\": false,\n      \"note\": null,\n      \"cycle_total_spent\": \"156422.01\",\n      \"cycle_total_orders\": 45,\n      \"cycle_total_points_earned\": \"20913.37\",\n      \"vip_tier_achieved_at\": \"2026-06-18T12:37:44.000000Z\",\n      \"vip_tier_expire_at\": null,\n      \"vip_tier_perks_provisioned\": true,\n      \"created_at\": \"2026-06-18T12:37:44.000000Z\",\n      \"updated_at\": \"2026-06-23T17:23:14.000000Z\",\n      \"vip_tier_name\": \"Gold\"\n    },\n    \"earned_credits\": [\n      {\n        \"id\": 286,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": 139246,\n        \"comment\": \"Points on order #1197\",\n        \"rule_id\": 50,\n        \"column_value\": \"1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1743597,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253676392667\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:22:08.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:22:08\",\n        \"spent_in_pos\": false\n      }\n    ],\n    \"spent_credits\": [\n      {\n        \"id\": 284,\n        \"shopify_customer_id\": 6789012345678,\n        \"credits\": -47498,\n        \"comment\": \"Spent on Order #1196 (Cart value)\",\n        \"rule_id\": 5,\n        \"column_value\": \"-1\",\n        \"credit_type_id\": 1,\n        \"used_credits\": 0,\n        \"current_credits\": 1465105,\n        \"credit_from\": null,\n        \"expiry_date\": null,\n        \"order_id\": \"7253674361051\",\n        \"shopify_order_total_price\": 3286.21,\n        \"internal_note\": null,\n        \"adjusted_by\": null,\n        \"created_at\": \"Jun 23, 2026\",\n        \"updated_at\": \"2026-06-23T17:20:37.000000Z\",\n        \"deleted_at\": null,\n        \"created_at_timestamp\": \"2026-06-23 17:20:37\",\n        \"spent_in_pos\": false\n      }\n    ]\n  },\n  \"customer_vip_tier\": {\n    \"id\": 1,\n    \"customer_id\": 4,\n    \"vip_tier_id\": 26,\n    \"is_admin_adjusted\": false,\n    \"is_customer_excluded\": false,\n    \"note\": null,\n    \"cycle_total_spent\": \"156422.01\",\n    \"cycle_total_orders\": 45,\n    \"cycle_total_points_earned\": \"20913.37\",\n    \"vip_tier_achieved_at\": \"2026-06-18T12:37:44.000000Z\",\n    \"vip_tier_expire_at\": null,\n    \"vip_tier_perks_provisioned\": true,\n    \"created_at\": \"2026-06-18T12:37:44.000000Z\",\n    \"updated_at\": \"2026-06-23T17:23:14.000000Z\",\n    \"vip_tier_name\": \"Gold\",\n    \"tier_name\": \"Gold\",\n    \"tier_logo\": \"https://cdn.shopify.com/s/files/1/0030/7491/6461/files/vip_tier_default_icon_bronze.svg?v=1777965852\"\n  },\n  \"special_dates\": [\n    {\n      \"id\": 55,\n      \"label\": \"Anniversary\",\n      \"allowed_dates\": \"any\",\n      \"allow_customer_edit\": true,\n      \"date\": \"2015-06-21\",\n      \"can_edit\": true,\n      \"today\": \"2026-12-16\",\n      \"min_date\": null,\n      \"max_date\": null\n    }\n  ]\n}"
                 },
                 {
                   "name": "200 OK — Customer Not Found",
@@ -6144,10 +6202,756 @@
               ]
             }
           ],
-          "description": "## Customer Profile\n\nThe **Customer Profile** APIs allow merchants to retrieve and manage customer profile information stored in Flits. Use these endpoints to build customer account pages, enable profile editing, and collect birthdate information for birthday reward campaigns.\n\n| API | Description |\n| --- | --- |\n| **Get Profile** | Returns the complete profile for a customer — personal details (name, email, phone, gender, birthdate), loyalty points balance, store credit balance, VIP tier status, and other Flits-specific customer data. |\n| **Update Profile** | Updates one or more customer profile fields. All fields are optional — send only the fields you want to change. Supported fields: `first_name`, `last_name`, `phone`, `birthdate`, `gender`. Changes are synced back to Shopify. |\n| **Add/Update Birthdate** | Saves or updates a customer's birthdate (format: `YYYY-MM-DD`). Send an empty string to clear the birthdate. Used for birthday reward campaigns and personalized loyalty experiences. |\n\n---\n\n### Common use cases\n\n- Build a customer account page with full profile information.\n- Allow customers to edit their personal details directly from your storefront.\n- Collect birthdates for birthday reward programs.\n- Sync customer profile data between Flits and external systems.\n\n---\n\n### Validation notes\n\n- **Phone number** — Must match the format expected by Shopify. Duplicate phone numbers across customers return a validation error.\n- **First name** — Maximum 255 characters.\n- **Birthdate** — Must use `YYYY-MM-DD` format. Invalid formats return a validation error.\n- All profile fields are optional for `Update Profile` — partial updates are supported.\n\n---\n\n### Authentication\n\nAll endpoints require a Flits API token. The birthdate endpoint uses `multipart/form-data` with the token in the request body (not the query string).\n\n```\n?token={{flits_token}}   (Get Profile, Update Profile)\n```\n\nRequests are scoped to a store (`{{storeID}}`) and customer (`{{customerID}}`)."
+          "description": "## Customer Profile\n\nThe **Customer Profile** APIs allow merchants to retrieve and manage customer profile information stored in Flits. Use these endpoints to build customer account pages, enable profile editing, and collect birthdate information for birthday reward campaigns.\n\n| API | Description |\n| --- | --- |\n| **Get Profile** | Returns the complete profile for a customer — personal details (name, email, phone, gender, birthdate), loyalty points balance, store credit balance, VIP tier status, and other Flits-specific customer data. |\n| **Update Profile** | Updates one or more customer profile fields. All fields are optional — send only the fields you want to change. Supported fields: `first_name`, `last_name`, `phone`, `birthdate`, `gender`. Changes are synced back to Shopify. |\n| **Add/Update Birthdate** | Saves or updates a customer's birthdate (format: `YYYY-MM-DD`). Send an empty string to clear the birthdate. Used for birthday reward campaigns and personalized loyalty experiences. |\n\nFor other customer dates such as an anniversary or a baby due date, use the [Special Dates](#special-dates) APIs.\n\n---\n\n### Common use cases\n\n- Build a customer account page with full profile information.\n- Allow customers to edit their personal details directly from your storefront.\n- Collect birthdates for birthday reward programs.\n- Sync customer profile data between Flits and external systems.\n\n---\n\n### Validation notes\n\n- **Phone number** — Must match the format expected by Shopify. Duplicate phone numbers across customers return a validation error.\n- **First name** — Maximum 255 characters.\n- **Birthdate** — Must use `YYYY-MM-DD` format. Invalid formats return a validation error.\n- All profile fields are optional for `Update Profile` — partial updates are supported.\n\n---\n\n### Authentication\n\nAll endpoints require a Flits API token. The birthdate endpoint uses `multipart/form-data` with the token in the request body (not the query string).\n\n```\n?token={{flits_token}}   (Get Profile, Update Profile)\n```\n\nRequests are scoped to a store (`{{storeID}}`) and customer (`{{customerID}}`)."
+        },
+        {
+          "name": "Special Dates",
+          "item": [
+            {
+              "name": "Get Special Dates",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "{{storeID}}",
+                    "{{customerID}}",
+                    "special_dates"
+                  ],
+                  "query": [
+                    {
+                      "key": "token",
+                      "value": "{{flits_token}}",
+                      "description": "Your Flits API token"
+                    }
+                  ]
+                },
+                "description": "## Get Special Dates\n\nReturns every **special date field** the merchant has enabled (for example *Anniversary* or *Baby Due Date*), together with the date the customer has saved for each one. Use it to build the special dates section of a customer account page, profile form or loyalty widget.\n\nThe response tells you everything you need to render each date input: the label, which dates are allowed, the date limits, and whether the customer can still change a saved date.\n\n> [!IMPORTANT] Check `status` in the response body\n> Errors that are not authentication or routing errors return **HTTP `200`** with `\"status\": false`. Always check the `status` field, not only the HTTP status code.\n\n---\n\n### Authentication\n\nPass the Flits token as a query parameter:\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Path Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `storeID` | string | ✅ Yes | Unique identifier of your Flits store |\n| `customerID` | string | ✅ Yes | Shopify customer ID (numeric) |\n\n---\n\n### Response Fields\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `true` when the request succeeded |\n| `fields` | array | One object per **enabled** special date field |\n| `fields[].id` | integer | Field ID. Send it as `field_id` to [Save Special Date](#save-special-date) |\n| `fields[].label` | string | Field name set by the merchant, e.g. `Anniversary`. Merchant text — escape it before rendering as HTML |\n| `fields[].allowed_dates` | string | `past` (today or earlier), `future` (today or later) or `any` |\n| `fields[].allow_customer_edit` | boolean | The merchant setting: can customers change a date after saving it |\n| `fields[].date` | string \\| null | The customer's saved date (`YYYY-MM-DD`), or `null` if not saved yet |\n| `fields[].can_edit` | boolean | Whether the customer can change the date **right now**. `false` when a date is saved and the merchant does not allow edits — show the date as read-only |\n| `fields[].today` | string | Today's date on the **store's** calendar (`YYYY-MM-DD`) |\n| `fields[].min_date` | string \\| null | Earliest date the save will accept, or `null` for no limit |\n| `fields[].max_date` | string \\| null | Latest date the save will accept, or `null` for no limit |\n\nUse `min_date` / `max_date` as the limits of your date picker. They are calculated on the store's calendar — the same one [Save Special Date](#save-special-date) checks against — so customers in another time zone are not offered a date the save would refuse.\n\n---\n\n### Response Codes\n\n| HTTP | Body | When |\n| --- | --- | --- |\n| `200` | `\"status\": true` | Fields returned |\n| `401` | `{\"status\": false, \"error\": \"Invalid Request\"}` | `token` missing or invalid, or the token does not belong to `storeID` |\n| `404` | HTML \"Page Not Found\" | `customerID` is not numeric |\n| `405` | HTML \"Method Not Allowed\" | Any method other than `GET` |\n\n> [!IMPORTANT] Unknown customers are not rejected\n> A numeric `customerID` that does not exist in Flits still returns `200` with the store's fields and `\"date\": null`. Make sure you send the correct Shopify customer ID.\n\n---\n\n### Example Request\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}'\n```\n\n---\n\n### Example Response\n\n```json\n{\n  \"status\": true,\n  \"fields\": [\n    {\n      \"id\": 55,\n      \"label\": \"Anniversary\",\n      \"allowed_dates\": \"any\",\n      \"allow_customer_edit\": true,\n      \"date\": \"2015-06-21\",\n      \"can_edit\": true,\n      \"today\": \"2026-12-16\",\n      \"min_date\": null,\n      \"max_date\": null\n    }\n  ]\n}\n```\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}'\n```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\n\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/special_dates?token=${encodeURIComponent(token)}`;\nconst response = await fetch(url);\nconst data = await response.json();\n\nif (data.status) {\n  for (const field of data.fields) {\n    console.log(field.id, field.label, field.date, field.can_edit ? 'editable' : 'locked');\n  }\n}\n```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\n\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/special_dates\"\nresponse = requests.get(url, params={'token': token})\ndata = response.json()\nprint(data)\n```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/special_dates?token=\" . urlencode($token);\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n```\n\n### HTTP\n\n```http\nGET /api/1/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}} HTTP/1.1\nHost: app.getflits.com\n```\n\n---\n\n### Notes\n\n- Only **enabled** fields are returned. A field the merchant disables disappears from this list.\n- The birthday is **not** part of this list — use [Add/Update Birthdate](#addupdate-birthdate) for it.\n- The same `special_dates` list is also included in the [Get Customer Points Balance](#get-customer-points-balance) response, so if you already call that API you do not need this one."
+              },
+              "response": [
+                {
+                  "name": "200 OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates"
+                      ],
+                      "query": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "description": "Your Flits API token"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"fields\": [\n    {\n      \"id\": 55,\n      \"label\": \"Anniversary\",\n      \"allowed_dates\": \"any\",\n      \"allow_customer_edit\": true,\n      \"date\": \"2015-06-21\",\n      \"can_edit\": true,\n      \"today\": \"2026-12-16\",\n      \"min_date\": null,\n      \"max_date\": null\n    }\n  ]\n}"
+                },
+                {
+                  "name": "200 OK — No Date Saved Yet",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates"
+                      ],
+                      "query": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "description": "Your Flits API token"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"fields\": [\n    {\n      \"id\": 55,\n      \"label\": \"Anniversary\",\n      \"allowed_dates\": \"any\",\n      \"allow_customer_edit\": true,\n      \"date\": null,\n      \"can_edit\": true,\n      \"today\": \"2026-12-16\",\n      \"min_date\": null,\n      \"max_date\": null\n    }\n  ]\n}"
+                },
+                {
+                  "name": "401 Unauthorized",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates"
+                      ],
+                      "query": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "description": "Your Flits API token"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Unauthorized",
+                  "code": 401,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": false,\n  \"error\": \"Invalid Request\"\n}"
+                },
+                {
+                  "name": "404 Not Found",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates"
+                      ],
+                      "query": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "description": "Your Flits API token"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": "html",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/html"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "https://app.getflits.com/api/1/{{storeID}}/abc/special_dates\n<div>Page Not Found</div>"
+                },
+                {
+                  "name": "405 Method Not Allowed",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates?token={{flits_token}}",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates"
+                      ],
+                      "query": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "description": "Your Flits API token"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Method Not Allowed",
+                  "code": 405,
+                  "_postman_previewlanguage": "html",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/html"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <style>body { background-color: #fff; color: #222; font: 16px/1.5 -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif; margin: 0; }\n.container { margin: 30px; max-width: 600px; }\nh1 { color: #dc3545; font-size: 24px; }\nh2 { font-size: 18px; }</style>\n</head>\n<body>\n<div class=\"container\">\n    <h1>Oops! An Error Occurred</h1>\n    <h2>The server returned a \"405 Method Not Allowed\".</h2>\n\n    <p>\n        Something is broken. Please let us know what you were doing when this error occurred.\n        We will fix it as soon as possible. Sorry for any inconvenience caused.\n    </p>\n</div>\n</body>\n</html>"
+                }
+              ]
+            },
+            {
+              "name": "Save Special Date",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "accept",
+                    "value": "*/*",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "token",
+                      "value": "{{flits_token}}",
+                      "type": "text",
+                      "description": "Authentication token provided by Flits."
+                    },
+                    {
+                      "key": "field_id",
+                      "value": "{{special_date_field_id}}",
+                      "type": "text",
+                      "description": "The field's id from Get Special Dates (e.g., 55).",
+                      "placeholder": "e.g. 55"
+                    },
+                    {
+                      "key": "date",
+                      "value": "{{special_date}}",
+                      "type": "text",
+                      "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                      "placeholder": "YYYY-MM-DD"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "{{storeID}}",
+                    "{{customerID}}",
+                    "special_dates_save"
+                  ]
+                },
+                "description": "## Save Special Date\n\nSaves the customer's date for one **special date field** (for example their *Anniversary*). Calling it again for the same field **updates** the date, as long as the merchant allows customers to edit it.\n\nThe first time a customer saves a date for a field, Flits credits the field's **On add** reward (if the merchant enabled one). The date-based rewards (on the date, once or every year) are then credited automatically on the saved date.\n\n> [!IMPORTANT] Check `status` in the response body\n> Validation errors return **HTTP `200`** with `\"status\": false` and an `error` code. Always check the `status` field, not only the HTTP status code.\n\n---\n\n### Authentication\n\nThis endpoint authenticates with the Flits token sent as a **form-data body field** (not a query parameter):\n\n| Field | Type | Required | Description |\n| --- | --- | --- | --- |\n| `token` | string | ✅ Yes | Your Flits API authentication token |\n\n---\n\n### Path Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `storeID` | string | ✅ Yes | Unique identifier of your Flits store |\n| `customerID` | string | ✅ Yes | Shopify customer ID (numeric) |\n\n---\n\n### Request Body\n\nSent as **`multipart/form-data`**.\n\n| Field | Type | Required | Format | Description |\n| --- | --- | --- | --- | --- |\n| `token` | string | ✅ Yes | — | Authentication token provided by Flits |\n| `field_id` | integer | ✅ Yes | — | The field's `id` from [Get Special Dates](#get-special-dates) |\n| `date` | string | ✅ Yes | `YYYY-MM-DD` | The date to save, e.g. `2015-06-21` |\n\n> [!IMPORTANT] An empty `date` clears the saved date\n> If `date` is missing or empty, the customer's saved date for that field is **removed** and the API still returns `\"status\": true`. Always send a valid date unless you really want to clear it.\n\n---\n\n### Date Rules\n\n- Format must be `YYYY-MM-DD` with a zero-padded month and day. `21-06-2015`, `2015/06/21` or impossible dates such as `2015-02-30` return `invalid_date`.\n- The date must match the field's `allowed_dates` setting: `past` accepts today or earlier, `future` accepts today or later, `any` accepts any valid date. \"Today\" is the store's date — use `min_date` / `max_date` from [Get Special Dates](#get-special-dates).\n- When a date is already saved and the merchant does not allow edits (`can_edit: false`), the save is refused with `edit_locked`.\n\n---\n\n### Response Fields\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `true` when the date was saved |\n| `field` | object | The field after the save, in the same shape as one item of `fields` in [Get Special Dates](#get-special-dates) |\n| `reward_queued` | boolean | `true` when the save queued the **On add** reward for processing. `false` when no reward was queued (for example the date was only updated) |\n| `error` | string | Only when `status` is `false` — one of the error codes below |\n\n> [!IMPORTANT] `reward_queued` is not a confirmation of credited points\n> The reward is processed in the background and is never credited twice. `reward_queued` can be `true` even when no points are added (for example when a date is cleared and saved again after the reward was already given). To confirm credited points, check the customer's activity with [Get Loyalty Points Activity](#get-loyalty-points-activity).\n\n---\n\n### Error Codes\n\n| `error` | Meaning | What to show the customer |\n| --- | --- | --- |\n| `invalid_date` | `date` is not a valid `YYYY-MM-DD` date | \"This date is not valid. Please check it and try again.\" |\n| `date_must_be_past` | The field only accepts past dates | \"Please pick a date that is not in the future.\" |\n| `date_must_be_future` | The field only accepts future dates | \"Please pick a date that is not in the past.\" |\n| `edit_locked` | A date is already saved and the merchant does not allow edits | \"This date has already been saved and can not be changed.\" |\n| `field_disabled` | The merchant has disabled this field | \"This date is not available any more.\" |\n| `field_not_found` | `field_id` is missing, not a number, or does not exist for this store | \"This date is not available any more.\" |\n\n### Response Codes\n\n| HTTP | Body | When |\n| --- | --- | --- |\n| `200` | `\"status\": true` | Date saved, updated or cleared |\n| `200` | `\"status\": false` + `error` | Validation error (see table above) |\n| `401` | `{\"status\": false, \"error\": \"Invalid Request\"}` | `token` missing or invalid, or the token does not belong to `storeID` |\n| `404` | HTML \"Page Not Found\" | `customerID` is not numeric |\n| `405` | HTML \"Method Not Allowed\" | Any method other than `POST` |\n\n---\n\n### Example Request\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/special_dates_save' \\\n--header 'accept: */*' \\\n--form 'token=\"{{flits_token}}\"' \\\n--form 'field_id=\"{{special_date_field_id}}\"' \\\n--form 'date=\"{{special_date}}\"'\n```\n\n---\n\n### Example Response\n\n```json\n{\n  \"status\": true,\n  \"field\": {\n    \"id\": 55,\n    \"label\": \"Anniversary\",\n    \"allowed_dates\": \"any\",\n    \"allow_customer_edit\": true,\n    \"date\": \"2015-06-20\",\n    \"can_edit\": true,\n    \"today\": \"2026-12-16\",\n    \"min_date\": null,\n    \"max_date\": null\n  },\n  \"reward_queued\": true\n}\n```\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://app.getflits.com/api/1/{{storeID}}/{{customerID}}/special_dates_save' \\\n--header 'accept: */*' \\\n--form 'token=\"{{flits_token}}\"' \\\n--form 'field_id=\"55\"' \\\n--form 'date=\"2015-06-20\"'\n```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst storeID = process.env.STORE_ID;\nconst customerID = process.env.CUSTOMER_ID;\nconst token = process.env.FLITS_TOKEN;\n\nconst form = new FormData();\nform.append('token', token);\nform.append('field_id', '55');        // the field's id from Get Special Dates\nform.append('date', '2015-06-20');    // YYYY-MM-DD\n\nconst url = `https://app.getflits.com/api/1/${storeID}/${customerID}/special_dates_save`;\nconst response = await fetch(url, {\n  method: 'POST',\n  headers: { 'accept': '*/*' }, // do NOT set Content-Type — the boundary is added automatically\n  body: form\n});\nconst data = await response.json();\n\nif (!data.status) {\n  console.error('Not saved:', data.error); // e.g. invalid_date, edit_locked\n} else {\n  console.log('Saved:', data.field.date);\n}\n```\n\n### Python (requests)\n\n```python\nimport requests\nimport os\nstore_id = os.environ.get('STORE_ID')\ncustomer_id = os.environ.get('CUSTOMER_ID')\ntoken = os.environ.get('FLITS_TOKEN')\n\nurl = f\"https://app.getflits.com/api/1/{store_id}/{customer_id}/special_dates_save\"\n# Using files=(None, value) forces a multipart/form-data request\nfiles = {\n    'token': (None, token),\n    'field_id': (None, '55'),\n    'date': (None, '2015-06-20'),  # YYYY-MM-DD\n}\nresponse = requests.post(url, files=files, headers={'accept': '*/*'})\ndata = response.json()\nprint(data)\n```\n\n### PHP (cURL)\n\n```php\n$storeID = getenv('STORE_ID');\n$customerID = getenv('CUSTOMER_ID');\n$token = getenv('FLITS_TOKEN');\n\n$url = \"https://app.getflits.com/api/1/{$storeID}/{$customerID}/special_dates_save\";\n$ch = curl_init($url);\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_POST, true);\n// Passing an array makes cURL send multipart/form-data\ncurl_setopt($ch, CURLOPT_POSTFIELDS, [\n    'token' => $token,\n    'field_id' => '55',\n    'date' => '2015-06-20', // YYYY-MM-DD\n]);\ncurl_setopt($ch, CURLOPT_HTTPHEADER, ['accept: */*']);\n$response = curl_exec($ch);\ncurl_close($ch);\n$data = json_decode($response, true);\nprint_r($data);\n?>\n```\n\n### HTTP\n\n```http\nPOST /api/1/{{storeID}}/{{customerID}}/special_dates_save HTTP/1.1\nHost: app.getflits.com\naccept: */*\nContent-Type: multipart/form-data; boundary=----FlitsBoundary\n\n------FlitsBoundary\nContent-Disposition: form-data; name=\"token\"\n\n{{flits_token}}\n------FlitsBoundary\nContent-Disposition: form-data; name=\"field_id\"\n\n55\n------FlitsBoundary\nContent-Disposition: form-data; name=\"date\"\n\n2015-06-20\n------FlitsBoundary--\n```\n\n---\n\n### Notes\n\n- The request is **`multipart/form-data`** — do not set a `Content-Type: application/json` header yourself.\n- Save one field per request. To save several dates, call the API once for each field.\n- The birthday is saved with [Add/Update Birthdate](#addupdate-birthdate), not with this API."
+              },
+              "response": [
+                {
+                  "name": "200 OK — Date Saved",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"field\": {\n    \"id\": 55,\n    \"label\": \"Anniversary\",\n    \"allowed_dates\": \"any\",\n    \"allow_customer_edit\": true,\n    \"date\": \"2015-06-20\",\n    \"can_edit\": true,\n    \"today\": \"2026-12-16\",\n    \"min_date\": null,\n    \"max_date\": null\n  },\n  \"reward_queued\": true\n}"
+                },
+                {
+                  "name": "200 OK — Date Updated",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"field\": {\n    \"id\": 55,\n    \"label\": \"Anniversary\",\n    \"allowed_dates\": \"any\",\n    \"allow_customer_edit\": true,\n    \"date\": \"2015-06-21\",\n    \"can_edit\": true,\n    \"today\": \"2026-12-16\",\n    \"min_date\": null,\n    \"max_date\": null\n  },\n  \"reward_queued\": false\n}"
+                },
+                {
+                  "name": "200 OK — Date Cleared",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"field\": {\n    \"id\": 55,\n    \"label\": \"Anniversary\",\n    \"allowed_dates\": \"any\",\n    \"allow_customer_edit\": true,\n    \"date\": null,\n    \"can_edit\": true,\n    \"today\": \"2026-12-16\",\n    \"min_date\": null,\n    \"max_date\": null\n  },\n  \"reward_queued\": false\n}"
+                },
+                {
+                  "name": "200 OK — Invalid Date",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": false,\n  \"error\": \"invalid_date\"\n}"
+                },
+                {
+                  "name": "200 OK — Field Not Found",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": false,\n  \"error\": \"field_not_found\"\n}"
+                },
+                {
+                  "name": "401 Unauthorized",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "Unauthorized",
+                  "code": 401,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": false,\n  \"error\": \"Invalid Request\"\n}"
+                },
+                {
+                  "name": "404 Not Found",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": "html",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/html"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "https://app.getflits.com/api/1/{{storeID}}/abc/special_dates_save\n<div>Page Not Found</div>"
+                },
+                {
+                  "name": "405 Method Not Allowed",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "accept",
+                        "value": "*/*",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "token",
+                          "value": "{{flits_token}}",
+                          "type": "text",
+                          "description": "Authentication token provided by Flits."
+                        },
+                        {
+                          "key": "field_id",
+                          "value": "{{special_date_field_id}}",
+                          "type": "text",
+                          "description": "The field's id from Get Special Dates (e.g., 55).",
+                          "placeholder": "e.g. 55"
+                        },
+                        {
+                          "key": "date",
+                          "value": "{{special_date}}",
+                          "type": "text",
+                          "description": "The date to save. Format: YYYY-MM-DD (e.g., 2015-06-21). Empty clears the saved date.",
+                          "placeholder": "YYYY-MM-DD"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{base_url}}/{{storeID}}/{{customerID}}/special_dates_save",
+                      "host": [
+                        "{{base_url}}"
+                      ],
+                      "path": [
+                        "{{storeID}}",
+                        "{{customerID}}",
+                        "special_dates_save"
+                      ]
+                    }
+                  },
+                  "status": "Method Not Allowed",
+                  "code": 405,
+                  "_postman_previewlanguage": "html",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/html"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <style>body { background-color: #fff; color: #222; font: 16px/1.5 -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif; margin: 0; }\n.container { margin: 30px; max-width: 600px; }\nh1 { color: #dc3545; font-size: 24px; }\nh2 { font-size: 18px; }</style>\n</head>\n<body>\n<div class=\"container\">\n    <h1>Oops! An Error Occurred</h1>\n    <h2>The server returned a \"405 Method Not Allowed\".</h2>\n\n    <p>\n        Something is broken. Please let us know what you were doing when this error occurred.\n        We will fix it as soon as possible. Sorry for any inconvenience caused.\n    </p>\n</div>\n</body>\n</html>"
+                }
+              ]
+            }
+          ],
+          "description": "## Special Dates\n\nThe **Special Dates** APIs let customers save important dates other than their birthday — for example an **Anniversary**, a **Baby Due Date**, or any custom date the merchant creates — and earn loyalty points for them.\n\nMerchants set up each date field in **Flits Admin → Loyalty Program → Add Ways to Earn → Special Dates**. Each field has its own label, allowed dates (past, future or any), an edit setting, and its own rewards:\n\n| Reward | When points are credited |\n| --- | --- |\n| **On add** | Once, when the customer saves the date for the first time |\n| **On date — one-time** | Once, on the saved date |\n| **On date — recurring** | Every year, on the saved date |\n\nFlits credits the date-based rewards automatically on the saved date — no API call is needed for that. Your integration only needs to **show the fields** and **save the customer's dates**.\n\n| API | Description |\n| --- | --- |\n| **Get Special Dates** | Returns every enabled special date field for the store, with the date the customer has saved (or `null`) and whether the customer can still change it. |\n| **Save Special Date** | Saves, updates or clears the customer's date for one field. The **On add** reward is credited the first time a date is saved. |\n\n---\n\n### Typical integration flow\n\n1. Call [Get Special Dates](#get-special-dates) to get the fields (`id`, `label`) and the customer's saved dates.\n2. Show a date input for each field. Respect `can_edit` (lock the input when it is `false`) and the `min_date` / `max_date` limits.\n3. When the customer saves, call [Save Special Date](#save-special-date) with the field's `id` as `field_id` and the date as `YYYY-MM-DD`.\n4. To show how many points each date is worth, use [Get Earn & Redeem Rules](#get-earn-redeem-rules) with `special_dates=1`.\n\n---\n\n### Points are never credited twice\n\n> [!IMPORTANT] One reward per date\n> The **On add** reward is credited only once per customer and field — saving the same date again, editing it, or clearing and re-adding it does **not** credit it again. Date-based rewards are credited once per date (once a year for recurring rewards). Integrations do not need to guard against duplicate rewards.\n\n---\n\n### Authentication\n\nAll endpoints require your Flits API token (`token`). Requests are scoped to a store (`{{storeID}}`) and customer (`{{customerID}}`).\n\n| API | Where the token goes |\n| --- | --- |\n| Get Special Dates | Query string — `?token={{flits_token}}` |\n| Save Special Date | `multipart/form-data` body field `token` |\n\n---\n\n### Related APIs\n\n- [Get Earn & Redeem Rules](#get-earn-redeem-rules) — add `special_dates=1` to get the points for each special date field.\n- [Get Customer Points Balance](#get-customer-points-balance) — the response also includes the customer's `special_dates`.\n- [Add/Update Birthdate](#addupdate-birthdate) — the birthday is saved with its own API, not as a special date."
         }
       ],
-      "description": "## Flits Loyalty\n\nThe **Flits Loyalty** by [Flits](https://getflits.com) enables Shopify merchants to integrate a fully-featured customer rewards system into their storefront. This collection covers all endpoints required to power loyalty points, store credits, referral programs, VIP tiers, and customer profile management on your customer account page.\n\n---\n\n### Overview\n\n| Feature | Description |\n| --- | --- |\n| **Loyalty Points** | Reward customers for purchases, referrals, birthdays, and more |\n| **Store Credits** | Issue and track store credit balances (e.g., from refunds or manual adjustments) |\n| **Referral Program** | Let customers share referral links and earn points for successful referrals, including accepting a referral for a customer who already has an account |\n| **VIP Tiers** | Reward top customers with tiered status, exclusive benefits, and tier activity tracking |\n| **Customer Profile** | Retrieve and manage customer profile information, including birthdate and contact details |\n| **Balance Adjustment** | Manually add or deduct a customer's loyalty points or store credits, with a recorded reason |\n| **Points Estimation** | Estimate the loyalty points a customer will earn for an order before it is placed |\n| **Localization** | Fetch language-specific UI labels for all loyalty-related sections |\n\n---\n\n### Base URL\n\n```\nhttps://app.getflits.com/api/1\n\n ```\n\nAll requests use the `base_url` variable. Set this in your environment or collection variables.\n\n---\n\n### Authentication\n\nAll endpoints require a **Flits API token** passed as a query parameter:\n\n```\n?token={{flits_token}}\n\n ```\n\n| Variable | Description |\n| --- | --- |\n| `flits_token` | Your Flits API authentication token. This will be provided by Flits team |\n| `storeID` | Your unique Flits store identifier. This will be provided by Flits team. |\n| `customerID` | The ID of the customer making the request |\n| `language_code` | Language code for localized content (e.g., `en`, `fr`, `de`) |\n\n> [!IMPORTANT] Credentials are issued by Flits\n> `flits_token` and `storeID` are provided by the Flits team. Set them in your environment before running any request — calls without a valid token are rejected with `401 Unauthorized`.\n  \n\n---\n\n### Collection Structure\n\n| Folder | Key APIs | Description |\n| --- | --- | --- |\n| **Reward Program** | Get Earn & Redeem Rules, Get Customer Available Spent Rule, Get Customer Points Balance, Get Loyalty Points Activity, Apply Loyalty Points, Get Language Content | Loyalty points — earn & redeem rules, points balance, activity history, and redemption |\n| **Referral** | Get Referral Data, Accept Referral Invitation | Referral program details, referral codes, earned rewards, and accepting a referral for an existing customer |\n| **VIP Tier** | Get Current Tier, Get Customer Benefits, Get Tier Activity | VIP tier status, tier benefits, and tier activity history |\n| **Store Credit** | Get Customer Store Credits Balance, Get Store Credits Activity, Get Customer Available Spent Rule, Apply Store Credit, Get Language Content | Store credit balance, activity history, and redemption |\n| **Balance Adjustment** | Adjust Points or Credits | Manually add or deduct a customer's loyalty points or store credits |\n| **Points Estimation** | Estimate Loyalty Points | Estimate the points a customer will earn for an order before it is placed |\n| **Customer Profile** | Get Profile, Update Profile, Add/Update Birthdate | Customer profile management and birthdate tracking |\n\n---\n\n### Response Codes\n\nAll endpoints follow a consistent response structure:\n\n| Status Code | Meaning |\n| --- | --- |\n| `200 OK` | Request succeeded. Response body contains the requested data. |\n| `400 Bad Request` | A required parameter is missing or has an invalid value. |\n| `401 Unauthorized` | The `token` is missing, expired, or invalid. |\n| `404 Not Found` | The specified `storeID` or `customerID` does not exist. |\n| `500 Internal Server Error` | An unexpected server-side error occurred. |\n\n---\n\n### Quick Setup\n\n1. Open the **Flits** environment.\n2. Set the following variables: `base_url` → `https://app.getflits.com/api/1`, `storeID` → your Flits store ID, `customerID` → the customer’s ID, `flits_token` → your Flits API token, and `language_code` → e.g. `en`.\n3. Select the environment and run any request in the collection.\n    \n\n---\n\n### Resources\n\n- [Flits Website](https://getflits.com)\n    \n\n---\n\n### Rate Limiting\n\n> **Current Status:** No hard rate limits are enforced on this API at this time. \n  \n\nWhile there are no enforced rate limits currently, we recommend following these best practices to ensure stable integrations:\n\n| Recommendation | Details |\n| --- | --- |\n| **Avoid burst requests** | Do not fire multiple requests simultaneously for the same customer in rapid succession |\n| **Cache responses** | Cache balance and rules responses client-side for 30–60 seconds to reduce redundant calls |\n| **Paginate activity feeds** | Use the `page` parameter when fetching activity history instead of loading all records at once |\n| **Retry with backoff** | If you receive a `500` response, wait at least 1–2 seconds before retrying |\n\n> ⚠️ Rate limits may be introduced in future API versions. Monitor the [Flits changelog](https://getflits.com) for updates. \n  \n\n---\n\n### Standard Error Response Format\n\nAll error responses follow a consistent JSON structure:\n\n```json\n{\n  \"status\": false,\n  \"error\": \"A human-readable description of what went wrong\"\n}\n```\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `false` for all error responses |\n| `error` | string | Human-readable error message |\n\n---\n\n### HTTP Status Code Reference\n\n| Code | Name | When It Occurs |\n| --- | --- | --- |\n| `200` | OK | Request succeeded. Response body contains the requested data |\n| `400` | Bad Request | Missing or invalid request parameters (e.g., missing `language_code`, invalid `token` format) |\n| `401` | Unauthorized | The `token` query parameter is missing, expired, or does not match the store |\n| `404` | Not Found | The `storeID` or `customerID` does not exist in the Flits system |\n| `500` | Internal Server Error | An unexpected server-side error occurred. Retry after a short delay |\n\n---\n\n### Troubleshooting Guide\n\n#### ❌ `401 Unauthorized` — Token Issues\n\n**Symptoms:** All requests return `401` regardless of endpoint.\n\n**Checklist:**\n\n1. Verify `flits_token` is set in your active environment (`Flits`)\n2. Confirm the token belongs to the correct store — tokens are store-scoped\n3. Check that the token has not expired or been rotated in your Flits dashboard\n4. Ensure the token is passed as `?token=` in the query string, not as a header\n    \n\n---\n\n#### ❌ `404 Not Found` — Store or Customer Not Found\n\n**Symptoms:** Requests to customer-specific endpoints return `404`.\n\n**Checklist:**\n\n1. Verify `storeID` matches your Flits store identifier exactly (case-sensitive)\n2. Confirm `customerID` is a valid Shopify customer ID associated with your store\n3. Ensure the customer has an active account in Flits (new customers may not be synced yet)\n4. For `Get Language Content`, confirm the store has the Flits Loyalty app installed and active\n    \n\n---\n\n#### ❌ `400 Bad Request` — Missing or Invalid Parameters\n\n**Symptoms:** Specific endpoints return `400` with validation errors.\n\n**Checklist:**\n\n1. For `Get Language Content`: ensure `language_code` is a valid ISO 639-1 code (e.g., `en`, `fr`, `de`)\n2. For `Get Earn & Redeem Rules`: ensure `version=loyalty_update` is included in the query string\n3. For activity endpoints: ensure `page` is a positive integer if provided\n4. Check that no required environment variables are empty — open `Flits` environment and verify all five variables are populated\n    \n\n---\n\n#### ❌ `500 Internal Server Error` — Server-Side Failures\n\n**Symptoms:** Intermittent failures on otherwise valid requests.\n\n**Recommended Actions:**\n\n1. Wait 2–5 seconds and retry the request\n2. Check if the issue is isolated to one endpoint or affects all endpoints\n3. If the issue persists for more than 5 minutes, contact [Flits Support](https://getflits.com)\n4. Include the full request URL (with parameters redacted) and timestamp when reporting\n    \n\n---\n\n#### ❌ \"Could Not Load Examples\" in Documentation\n\n**Symptoms:** Published documentation shows \"Could Not Load Examples\" for some requests.\n\n**Resolution:** All requests in this collection now have saved examples (200 OK, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Server Error). If you still see this error, try refreshing the documentation page or re-publishing the collection.\n\n---\n\n### Environment Setup Checklist\n\nBefore making any requests, ensure all variables are set in the **Flits** environment:\n\n| Variable | Example Value | Description |\n| --- | --- | --- |\n| `base_url` | `https://app.getflits.com/api/1` | Base URL for all API requests |\n| `storeID` | `your-store-id` | Your unique Flits store identifier |\n| `customerID` | `shopify-customer-id` | The Shopify customer ID to query |\n| `flits_token` | `your-api-token` | Your Flits API authentication token |\n| `language_code` | `en` | ISO 639-1 language code for localized content |"
+      "description": "## Flits Loyalty\n\nThe **Flits Loyalty** by [Flits](https://getflits.com) enables Shopify merchants to integrate a fully-featured customer rewards system into their storefront. This collection covers all endpoints required to power loyalty points, store credits, referral programs, VIP tiers, and customer profile management (including special dates) on your customer account page.\n\n---\n\n### Overview\n\n| Feature | Description |\n| --- | --- |\n| **Loyalty Points** | Reward customers for purchases, referrals, birthdays, and more |\n| **Store Credits** | Issue and track store credit balances (e.g., from refunds or manual adjustments) |\n| **Referral Program** | Let customers share referral links and earn points for successful referrals, including accepting a referral for a customer who already has an account |\n| **VIP Tiers** | Reward top customers with tiered status, exclusive benefits, and tier activity tracking |\n| **Customer Profile** | Retrieve and manage customer profile information, including birthdate and contact details |\n| **Special Dates** | Reward customers for anniversaries, baby due dates and other custom dates — on adding the date, on the date, or every year |\n| **Balance Adjustment** | Manually add or deduct a customer's loyalty points or store credits, with a recorded reason |\n| **Points Estimation** | Estimate the loyalty points a customer will earn for an order before it is placed |\n| **Localization** | Fetch language-specific UI labels for all loyalty-related sections |\n\n---\n\n### Base URL\n\n```\nhttps://app.getflits.com/api/1\n\n ```\n\nAll requests use the `base_url` variable. Set this in your environment or collection variables.\n\n---\n\n### Authentication\n\nAll endpoints require a **Flits API token** passed as a query parameter:\n\n```\n?token={{flits_token}}\n\n ```\n\n| Variable | Description |\n| --- | --- |\n| `flits_token` | Your Flits API authentication token. This will be provided by Flits team |\n| `storeID` | Your unique Flits store identifier. This will be provided by Flits team. |\n| `customerID` | The ID of the customer making the request |\n| `language_code` | Language code for localized content (e.g., `en`, `fr`, `de`) |\n\n> [!IMPORTANT] Credentials are issued by Flits\n> `flits_token` and `storeID` are provided by the Flits team. Set them in your environment before running any request — calls without a valid token are rejected with `401 Unauthorized`.\n  \n\n---\n\n### Collection Structure\n\n| Folder | Key APIs | Description |\n| --- | --- | --- |\n| **Reward Program** | Get Earn & Redeem Rules, Get Customer Available Spent Rule, Get Customer Points Balance, Get Loyalty Points Activity, Apply Loyalty Points, Get Language Content | Loyalty points — earn & redeem rules, points balance, activity history, and redemption |\n| **Referral** | Get Referral Data, Accept Referral Invitation | Referral program details, referral codes, earned rewards, and accepting a referral for an existing customer |\n| **VIP Tier** | Get Current Tier, Get Customer Benefits, Get Tier Activity | VIP tier status, tier benefits, and tier activity history |\n| **Store Credit** | Get Customer Store Credits Balance, Get Store Credits Activity, Get Customer Available Spent Rule, Apply Store Credit, Get Language Content | Store credit balance, activity history, and redemption |\n| **Balance Adjustment** | Adjust Points or Credits | Manually add or deduct a customer's loyalty points or store credits |\n| **Points Estimation** | Estimate Loyalty Points | Estimate the points a customer will earn for an order before it is placed |\n| **Customer Profile** | Get Profile, Update Profile, Add/Update Birthdate | Customer profile management and birthdate tracking |\n| **Special Dates** | Get Special Dates, Save Special Date | Customer special dates (anniversary, baby due date, etc.) and their rewards |\n\n---\n\n### Response Codes\n\nAll endpoints follow a consistent response structure:\n\n| Status Code | Meaning |\n| --- | --- |\n| `200 OK` | Request succeeded. Response body contains the requested data. |\n| `400 Bad Request` | A required parameter is missing or has an invalid value. |\n| `401 Unauthorized` | The `token` is missing, expired, or invalid. |\n| `404 Not Found` | The specified `storeID` or `customerID` does not exist. |\n| `500 Internal Server Error` | An unexpected server-side error occurred. |\n\n---\n\n### Quick Setup\n\n1. Open the **Flits** environment.\n2. Set the following variables: `base_url` → `https://app.getflits.com/api/1`, `storeID` → your Flits store ID, `customerID` → the customer’s ID, `flits_token` → your Flits API token, and `language_code` → e.g. `en`.\n3. Select the environment and run any request in the collection.\n    \n\n---\n\n### Resources\n\n- [Flits Website](https://getflits.com)\n    \n\n---\n\n### Rate Limiting\n\n> **Current Status:** No hard rate limits are enforced on this API at this time. \n  \n\nWhile there are no enforced rate limits currently, we recommend following these best practices to ensure stable integrations:\n\n| Recommendation | Details |\n| --- | --- |\n| **Avoid burst requests** | Do not fire multiple requests simultaneously for the same customer in rapid succession |\n| **Cache responses** | Cache balance and rules responses client-side for 30–60 seconds to reduce redundant calls |\n| **Paginate activity feeds** | Use the `page` parameter when fetching activity history instead of loading all records at once |\n| **Retry with backoff** | If you receive a `500` response, wait at least 1–2 seconds before retrying |\n\n> ⚠️ Rate limits may be introduced in future API versions. Monitor the [Flits changelog](https://getflits.com) for updates. \n  \n\n---\n\n### Standard Error Response Format\n\nAll error responses follow a consistent JSON structure:\n\n```json\n{\n  \"status\": false,\n  \"error\": \"A human-readable description of what went wrong\"\n}\n```\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `false` for all error responses |\n| `error` | string | Human-readable error message |\n\n---\n\n### HTTP Status Code Reference\n\n| Code | Name | When It Occurs |\n| --- | --- | --- |\n| `200` | OK | Request succeeded. Response body contains the requested data |\n| `400` | Bad Request | Missing or invalid request parameters (e.g., missing `language_code`, invalid `token` format) |\n| `401` | Unauthorized | The `token` query parameter is missing, expired, or does not match the store |\n| `404` | Not Found | The `storeID` or `customerID` does not exist in the Flits system |\n| `500` | Internal Server Error | An unexpected server-side error occurred. Retry after a short delay |\n\n---\n\n### Troubleshooting Guide\n\n#### ❌ `401 Unauthorized` — Token Issues\n\n**Symptoms:** All requests return `401` regardless of endpoint.\n\n**Checklist:**\n\n1. Verify `flits_token` is set in your active environment (`Flits`)\n2. Confirm the token belongs to the correct store — tokens are store-scoped\n3. Check that the token has not expired or been rotated in your Flits dashboard\n4. Ensure the token is passed as `?token=` in the query string, not as a header\n    \n\n---\n\n#### ❌ `404 Not Found` — Store or Customer Not Found\n\n**Symptoms:** Requests to customer-specific endpoints return `404`.\n\n**Checklist:**\n\n1. Verify `storeID` matches your Flits store identifier exactly (case-sensitive)\n2. Confirm `customerID` is a valid Shopify customer ID associated with your store\n3. Ensure the customer has an active account in Flits (new customers may not be synced yet)\n4. For `Get Language Content`, confirm the store has the Flits Loyalty app installed and active\n    \n\n---\n\n#### ❌ `400 Bad Request` — Missing or Invalid Parameters\n\n**Symptoms:** Specific endpoints return `400` with validation errors.\n\n**Checklist:**\n\n1. For `Get Language Content`: ensure `language_code` is a valid ISO 639-1 code (e.g., `en`, `fr`, `de`)\n2. For `Get Earn & Redeem Rules`: ensure `version=loyalty_update` is included in the query string\n3. For activity endpoints: ensure `page` is a positive integer if provided\n4. Check that no required environment variables are empty — open `Flits` environment and verify all five variables are populated\n    \n\n---\n\n#### ❌ `500 Internal Server Error` — Server-Side Failures\n\n**Symptoms:** Intermittent failures on otherwise valid requests.\n\n**Recommended Actions:**\n\n1. Wait 2–5 seconds and retry the request\n2. Check if the issue is isolated to one endpoint or affects all endpoints\n3. If the issue persists for more than 5 minutes, contact [Flits Support](https://getflits.com)\n4. Include the full request URL (with parameters redacted) and timestamp when reporting\n    \n\n---\n\n#### ❌ \"Could Not Load Examples\" in Documentation\n\n**Symptoms:** Published documentation shows \"Could Not Load Examples\" for some requests.\n\n**Resolution:** All requests in this collection now have saved examples (200 OK, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Server Error). If you still see this error, try refreshing the documentation page or re-publishing the collection.\n\n---\n\n### Environment Setup Checklist\n\nBefore making any requests, ensure all variables are set in the **Flits** environment:\n\n| Variable | Example Value | Description |\n| --- | --- | --- |\n| `base_url` | `https://app.getflits.com/api/1` | Base URL for all API requests |\n| `storeID` | `your-store-id` | Your unique Flits store identifier |\n| `customerID` | `shopify-customer-id` | The Shopify customer ID to query |\n| `flits_token` | `your-api-token` | Your Flits API authentication token |\n| `language_code` | `en` | ISO 639-1 language code for localized content |"
     },
     {
       "name": "Flits Wishlist",
@@ -15169,6 +15973,18 @@
       "key": "cart_line_key",
       "value": "",
       "description": "Cart line item key from a fresh GET /cart.js, used by /cart/change.js."
+    },
+    {
+      "key": "special_date_field_id",
+      "value": "",
+      "type": "string",
+      "description": "Special date field id from Get Special Dates"
+    },
+    {
+      "key": "special_date",
+      "value": "",
+      "type": "string",
+      "description": "Special date to save, YYYY-MM-DD"
     }
   ]
 }
