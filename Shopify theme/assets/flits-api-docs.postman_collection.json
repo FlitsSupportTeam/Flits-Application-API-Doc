@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "d6652d1a-f22f-4fab-a95b-459c3013c308",
     "name": "Flits",
-    "description": "## Flits API Documentation\n\nWelcome to the Flits API Documentation.\n\nThe Flits APIs allow merchants and developers to integrate Loyalty Programs, Store Credits, VIP Tiers, Customer Profiles, Referrals, and Wishlist functionality directly into their storefronts and applications.\n\nUsing these APIs, you can:\n\n- Retrieve customer loyalty information.\n- Manage and redeem loyalty points.\n- Manage store credits.\n- Access and update customer profile information.\n- Manage VIP tiers and customer benefits.\n- Build referral experiences.\n- Manage wishlists and wishlist analytics.\n- Track customer interactions and events.\n- Integrate Flits features into custom storefronts and applications.\n\n---\n\n## Available API Modules\n\n### Flits Loyalty\n\nThe Flits Loyalty APIs provide access to:\n\n- Reward Program APIs\n- Referral APIs\n- VIP Tier APIs\n- Store Credit APIs\n- Balance Adjustment APIs\n- Points Estimation APIs\n- Customer Profile APIs\n\nThese APIs can be used to:\n\n- Retrieve customer balances and activities.\n- Fetch store-level loyalty rules.\n- Apply loyalty points and store credits.\n- Manage customer profile information.\n- Retrieve customer benefits and VIP tiers.\n- Build referral experiences.\n- Manually add or deduct loyalty points and store credits.\n- Estimate the points a customer will earn before an order is placed.\n\n---\n\n#### Reward Program\n\nProvides APIs for:\n\n- Earn and Redeem Rules\n- Customer Available Spent Rules\n- Customer Loyalty Balance\n- Loyalty Activity\n- Applying Loyalty Points\n- Loyalty Language Content\n- Special Dates (listing the special date fields, such as an anniversary or a baby due date, and saving the customer's dates, which credits the special date rewards)\n\n---\n\n#### Referral\n\nProvides APIs for:\n\n- Customer referral information\n- Referral rewards\n- Referral links\n- Accepting a referral invitation for an existing customer\n\n---\n\n#### VIP Tier\n\nProvides APIs for:\n\n- Customer's current tier\n- Customer benefits\n- Tier activity history\n\n---\n\n#### Store Credit\n\nProvides APIs for:\n\n- Customer store credit balance\n- Store credit activity\n- Available redemption rules\n- Applying store credits\n- Language content\n\n---\n\n#### Balance Adjustment\n\nProvides APIs for:\n\n- Manually adding loyalty points or store credits\n- Manually deducting loyalty points or store credits\n- Recording a reason and an optional expiry for the adjustment (after a number of days, or on a fixed date)\n\n---\n\n#### Points Estimation\n\nProvides APIs for:\n\n- Estimating the loyalty points a customer will earn for an order\n- Previewing earnable points before the order is placed\n\n---\n\n#### Customer Profile\n\nProvides APIs for:\n\n- Customer profile information\n- Updating customer profile\n- Managing birthdate information\n\n---\n\n### Flits Wishlist\n\nProvides APIs for:\n\n- Adding products to wishlist\n- Removing products from wishlist\n- Retrieving wishlist data\n- Linking guest wishlists\n- Analytics event tracking\n- Creating and managing wishlist collections\n- Sharing a wishlist, a collection, or a selection of items\n- Collection-scoped item queries with filtering, sorting and pagination\n- Saving items for later (Save for Later)\n\n---\n\n#### Wishlist Core\n\nProvides APIs for:\n\n- Add to Wishlist\n- Remove from Wishlist\n- Get Wishlist Data\n- Link Guest to Shopify Customer\n\n---\n\n#### Analytics Events\n\nProvides APIs for:\n\n- Wishlist Button Click\n- Add to Cart\n\n---\n\n#### Save for Later\n\nProvides APIs for:\n\n- Saving cart or product items for later (reuses the wishlist endpoints with `wishlist_type: \"save_for_later\"`)\n- Reading and counting saved items\n- Removing saved items (single and bulk)\n- Moving saved items back to the cart\n- Save-for-Later analytics\n\n---\n\n#### Wishlist Share and Manage Collections\n\nProvides APIs for:\n\n- Adding and removing wishlist items, including within collections\n- Creating, renaming, deleting, moving and duplicating collections\n- Sharing the whole wishlist, a single collection, or a custom selection of items\n- Shared-page visitor reads and interaction tracking\n- Collection-scoped item queries with filtering, sorting, search and cursor pagination\n\n---\n\n## Authentication\n\nMost Flits APIs require:\n\n- `storeID`\n- `customerID`\n- `flits_token`\n\nWishlist APIs additionally require:\n\n- `merchant_id`\n- JWT Bearer Token\n\n---\n\n## Environment Variables\n\nThe documentation supports global environment variables.\n\nMerchants can configure variables such as:\n\n- `{{base_url}}`\n- `{{storeID}}`\n- `{{customerID}}`\n- `{{flits_token}}`\n- Wishlist variables\n\nand use them directly inside Try It and code examples.\n\n---\n\n## Real Response Examples\n\nThe documentation includes:\n\n- Real response examples\n- Multiple status examples\n- Error responses\n- Validation responses\n- Business logic responses\n\n---\n\n## Try It Feature\n\nEvery supported API includes:\n\n- cURL examples\n- JavaScript examples\n- PHP examples\n- Python examples\n- Interactive Try It functionality",
+    "description": "## Flits API Documentation\n\nWelcome to the Flits API Documentation.\n\nThe Flits APIs allow merchants and developers to integrate Loyalty Programs, Store Credits, VIP Tiers, Customer Profiles, Referrals, and Wishlist functionality directly into their storefronts and applications.\n\nUsing these APIs, you can:\n\n- Retrieve customer loyalty information.\n- Manage and redeem loyalty points.\n- Manage store credits.\n- Access and update customer profile information.\n- Manage VIP tiers and customer benefits.\n- Build referral experiences.\n- Manage wishlists and wishlist analytics.\n- Track customer interactions and events.\n- Integrate Flits features into custom storefronts and applications.\n\n---\n\n## Available API Modules\n\n### Flits Loyalty\n\nThe Flits Loyalty APIs provide access to:\n\n- Reward Program APIs\n- Referral APIs\n- VIP Tier APIs\n- Store Credit APIs\n- Balance Adjustment APIs\n- Points Estimation APIs\n- Customer Profile APIs\n\nThese APIs can be used to:\n\n- Retrieve customer balances and activities.\n- Fetch store-level loyalty rules.\n- Apply loyalty points and store credits.\n- Manage customer profile information.\n- Retrieve customer benefits and VIP tiers.\n- Build referral experiences.\n- Manually add or deduct loyalty points and store credits.\n- Estimate the points a customer will earn before an order is placed.\n\n---\n\n#### Reward Program\n\nProvides APIs for:\n\n- Earn and Redeem Rules\n- Customer Available Spent Rules\n- Customer Loyalty Balance\n- Loyalty Activity\n- Applying Loyalty Points\n- Loyalty Language Content\n- Special Dates (listing the special date fields, such as an anniversary or a baby due date, and saving the customer's dates, which credits the special date rewards)\n\n---\n\n#### Referral\n\nProvides APIs for:\n\n- Customer referral information\n- Referral rewards\n- Referral links\n- Accepting a referral invitation for an existing customer\n\n---\n\n#### VIP Tier\n\nProvides APIs for:\n\n- Customer's current tier\n- Customer benefits\n- Tier activity history\n\n---\n\n#### Store Credit\n\nProvides APIs for:\n\n- Customer store credit balance\n- Store credit activity\n- Available redemption rules\n- Applying store credits\n- Language content\n\n---\n\n#### Balance Adjustment\n\nProvides APIs for:\n\n- Manually adding loyalty points or store credits\n- Manually deducting loyalty points or store credits\n- Recording a reason and an optional expiry for the adjustment (after a number of days, or on a fixed date)\n- Confirming that an adjustment was applied\n\n---\n\n#### Points Estimation\n\nProvides APIs for:\n\n- Estimating the loyalty points a customer will earn for an order\n- Previewing earnable points before the order is placed\n\n---\n\n#### Customer Profile\n\nProvides APIs for:\n\n- Customer profile information\n- Updating customer profile\n- Managing birthdate information\n\n---\n\n### Flits Wishlist\n\nProvides APIs for:\n\n- Adding products to wishlist\n- Removing products from wishlist\n- Retrieving wishlist data\n- Linking guest wishlists\n- Analytics event tracking\n- Creating and managing wishlist collections\n- Sharing a wishlist, a collection, or a selection of items\n- Collection-scoped item queries with filtering, sorting and pagination\n- Saving items for later (Save for Later)\n\n---\n\n#### Wishlist Core\n\nProvides APIs for:\n\n- Add to Wishlist\n- Remove from Wishlist\n- Get Wishlist Data\n- Link Guest to Shopify Customer\n\n---\n\n#### Analytics Events\n\nProvides APIs for:\n\n- Wishlist Button Click\n- Add to Cart\n\n---\n\n#### Save for Later\n\nProvides APIs for:\n\n- Saving cart or product items for later (reuses the wishlist endpoints with `wishlist_type: \"save_for_later\"`)\n- Reading and counting saved items\n- Removing saved items (single and bulk)\n- Moving saved items back to the cart\n- Save-for-Later analytics\n\n---\n\n#### Wishlist Share and Manage Collections\n\nProvides APIs for:\n\n- Adding and removing wishlist items, including within collections\n- Creating, renaming, deleting, moving and duplicating collections\n- Sharing the whole wishlist, a single collection, or a custom selection of items\n- Shared-page visitor reads and interaction tracking\n- Collection-scoped item queries with filtering, sorting, search and cursor pagination\n\n---\n\n## Authentication\n\nMost Flits APIs require:\n\n- `storeID`\n- `customerID`\n- `flits_token`\n\nWishlist APIs additionally require:\n\n- `merchant_id`\n- JWT Bearer Token\n\n---\n\n## Environment Variables\n\nThe documentation supports global environment variables.\n\nMerchants can configure variables such as:\n\n- `{{base_url}}`\n- `{{storeID}}`\n- `{{customerID}}`\n- `{{flits_token}}`\n- Wishlist variables\n\nand use them directly inside Try It and code examples.\n\n---\n\n## Real Response Examples\n\nThe documentation includes:\n\n- Real response examples\n- Multiple status examples\n- Error responses\n- Validation responses\n- Business logic responses\n\n---\n\n## Try It Feature\n\nEvery supported API includes:\n\n- cURL examples\n- JavaScript examples\n- PHP examples\n- Python examples\n- Interactive Try It functionality",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "51481374",
     "_collection_link": "https://go.postman.co/collection/51481374-d6652d1a-f22f-4fab-a95b-459c3013c308?source=collection_link"
@@ -5705,7 +5705,7 @@
         },
         {
           "name": "Balance Adjustment",
-          "description": "## Balance Adjustment\n\nManually adjust a customer's Loyalty Points or Store Credits outside the normal earn-and-redeem flow. Use these endpoints to add or deduct a balance with a recorded reason — for goodwill gestures, corrections, or compensation.\n\n| API | Description |\n| --- | --- |\n| **Adjust Points or Credits** | Add or deduct a customer's Loyalty Points or Store Credits, with a reason and an optional expiry (after a number of days, or on a fixed date). |",
+          "description": "## Balance Adjustment\n\nManually adjust a customer's Loyalty Points or Store Credits outside the normal earn-and-redeem flow. Use these endpoints to add or deduct a balance with a recorded reason — for goodwill gestures, corrections, or compensation — and to confirm that the change was applied.\n\n| API | Description |\n| --- | --- |\n| **Adjust Points or Credits** | Add or deduct a customer's Loyalty Points or Store Credits, with a reason and an optional expiry (after a number of days, or on a fixed date). |\n| **Verify Adjustment** | Confirms whether an adjustment was applied, using the `adjust_credit_id` returned when the idempotency key header is sent. |\n\n---\n\n### Typical flow\n\n1. Call [Adjust Points or Credits](#adjust-points-or-credits) with a unique `flits-custom-action-idempotency-key` header.\n2. Take `adjust_credit_id` from the response.\n3. Call [Verify Adjustment](#verify-adjustment) until `status` is `true`.\n4. If the adjustment request failed or timed out, send it again with the **same** key. The balance changes only once.",
           "item": [
             {
               "name": "Adjust Points or Credits",
@@ -5754,7 +5754,7 @@
                     }
                   }
                 },
-                "description": "## Adjust Points or Credits\n\nManually add or deduct a customer's **Loyalty Points** or **Store Credits**, with a reason and an optional expiry (after a number of days, or on a fixed date). Use it for goodwill gestures, corrections, compensation, or any balance change made outside the normal earn-and-redeem flow.\n\n---\n\n### Endpoint\n\n```\nPOST https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action/{{custom_action_id}}\n```\n\n`{{custom_action_id}}` identifies the adjustment action configured for your store.\n\n---\n\n### Headers\n\n| Header | Value | Required | Description |\n| --- | --- | --- | --- |\n| `Content-Type` | `application/json` | Yes | The request body must be JSON. Requests sent without it are rejected with `415`. |\n| `x-api-key` | `{{x_api_key}}` | Yes | This will be provided by Flits Team. |\n\n---\n\n### Identifying the customer\n\nProvide **any one** of the following at the top level of the body — they are alternatives, not all required:\n\n| Field | Example |\n| --- | --- |\n| `customer_email` | `customer@example.com` |\n| `shopify_customer_id` | `1234567890` |\n| `customer_phone` | `+911234567890` |\n\nIf none is supplied, the request fails with `400`.\n\n---\n\n### Body Parameters\n\nAll adjustment fields live inside the `credit_details` object.\n\n| Field | Type | Required | Description |\n| --- | --- | --- | --- |\n| `credit_value` | number | Yes | How much to adjust. A positive number adds, a negative number deducts. Must be a plain number — see the note below. |\n| `comment_text` | string | Optional | The reason for the adjustment, stored alongside it for your records. |\n| `time_upto` | number | Optional | Number of days after which the adjusted amount expires. Use `-1` so it never expires. Ignored when `expiry_date` is sent. |\n| `expiry_date` | string | Optional | Fixed date on which the adjusted amount expires, as `YYYY-MM-DD` (for example `2027-01-02`). Must be later than today. Takes priority over `time_upto`. See **Expiry** below. |\n| `credit_type` | number | Optional | `1` = Loyalty Points, `2` = Store Credits. Defaults to Loyalty Points when omitted. |\n\n---\n\n### How `credit_value` works\n\n| Goal | Send | Result |\n| --- | --- | --- |\n| Add 20 | `20` | 20 added to the balance |\n| Deduct 20 | `-20` | 20 removed from the balance |\n\n> [!IMPORTANT] Send `credit_value` as a plain number\n> Write `20` — not `\"+20\"` and not `\"20\"`. A `+` prefix or quotes make the value a string: the API still replies `200 OK` but **no adjustment is made**.\n\n---\n\n### Expiry (`expiry_date` or `time_upto`)\n\nYou can make the adjusted amount expire in two ways:\n\n| Field | Example | Meaning |\n| --- | --- | --- |\n| `expiry_date` | `\"2027-01-02\"` | Expires on **2 January 2027**, whenever the adjustment was made. Best for campaigns that end on a fixed date |\n| `time_upto` | `30` | Expires **30 days** after the adjustment |\n| `time_upto` | `-1` | Never expires |\n\n**Which expiry is used.** Flits checks these in order and uses the first one that is set:\n\n1. `expiry_date` in the request\n2. The expiry date set on your adjustment action by the Flits team (if any)\n3. `time_upto` (from the request, or the default of your adjustment action). `-1` or no value means no expiry\n\nSo `time_upto: -1` does **not** remove an expiry date that is set on your adjustment action. Ask the Flits team if you are not sure how your action is set up.\n\n**Rules for `expiry_date`:**\n\n- Date only, in `YYYY-MM-DD` format. A value with a time, such as `2027-01-02 10:00:00`, is not accepted.\n- It must be **later than today** (UTC). Today's date or a past date is not accepted.\n- The amount expires at **midnight (12:00 AM) in your store's time zone** at the start of that date. For example, `2027-01-02` means it can still be used on 1 January and is gone on 2 January.\n- If the expiry date set on your adjustment action has already passed, new adjustments from that action get **no expiry**, unless you send `expiry_date` in the request.\n\n> [!IMPORTANT] An invalid `expiry_date` cancels the adjustment\n> If `expiry_date` is not a valid `YYYY-MM-DD` date, or is today or in the past, **no amount is added or deducted** and the request is not retried. The API still replies `200 OK`, because the date is checked after the request is accepted. Check the balance with [Get Profile](#get-profile) to confirm the adjustment.\n\n> [!IMPORTANT] Custom values must be enabled for your adjustment action\n> The values you send in `credit_details` (including `expiry_date` and `time_upto`) are applied only when custom details are enabled on your adjustment action. Otherwise the action's default values are used and your values are ignored. The Flits team enables this when they set up the action.\n\n---\n\n### Loyalty Points vs Store Credits (`credit_type`)\n\n| Value | Balance adjusted |\n| --- | --- |\n| `1` | Loyalty Points |\n| `2` | Store Credits |\n| omitted | Loyalty Points (default) |\n\n---\n\n### Example Request\n\n```json\n{\n  \"customer_email\": \"customer@example.com\",\n  \"credit_details\": {\n    \"credit_value\": 20,\n    \"comment_text\": \"Goodwill gesture for delayed delivery\",\n    \"time_upto\": -1,\n    \"credit_type\": 1\n  }\n}\n```\n\n**Expire on a fixed date instead:** replace `time_upto` with `expiry_date`:\n\n```json\n{\n  \"customer_email\": \"customer@example.com\",\n  \"credit_details\": {\n    \"credit_value\": 100,\n    \"comment_text\": \"Secret Santa reward\",\n    \"expiry_date\": \"2027-01-02\",\n    \"credit_type\": 1\n  }\n}\n```\n\nHere the customer gets 100 Loyalty Points that expire on 2 January 2027.\n\n**Deduct instead:** set `\"credit_value\": -20`.\n**Adjust Store Credits instead:** set `\"credit_type\": 2`.\n**Identify by Shopify Customer ID instead:** replace `customer_email` with `\"shopify_customer_id\": \"1234567890\"`.\n\n---\n\n> [!IMPORTANT] A `200` response does not confirm the adjustment\n> Only the API key, `Content-Type`, JSON body, and the presence of a customer identifier are checked up front. Everything else is processed asynchronously, so the reply is always the same generic acknowledgement.\n> Confirm the outcome by re-reading the balance with [Get Profile](#get-profile) rather than trusting the `200`.\n\nThat means the API replies `200 OK` even when:\n\n- the customer does not exist, or the email is malformed\n- `credit_value` is missing, empty, `null`, or a non-numeric string\n- `credit_type` or `time_upto` hold values outside the documented range\n- `expiry_date` is not a valid `YYYY-MM-DD` date, or is today or in the past (no adjustment is made)\n\n\n---\n\n### Response Scenarios\n\n| Status | Scenario | Description |\n| --- | --- | --- |\n| `200` | Adjustment accepted | The request was accepted for processing. See the note above — this does not guarantee the balance changed. |\n| `400` | Customer identifier required | None of `customer_email`, `customer_phone`, or `shopify_customer_id` was supplied. |\n| `400` | Body must be a JSON object | The body was valid JSON but not an object (for example an array or a bare string). |\n| `401` | Invalid API key | The `x-api-key` header is missing, empty, or incorrect. |\n| `415` | Unsupported Media Type | The request was sent without the `Content-Type: application/json` header. |"
+                "description": "## Adjust Points or Credits\n\nManually add or deduct a customer's **Loyalty Points** or **Store Credits**, with a reason and an optional expiry (after a number of days, or on a fixed date). Use it for goodwill gestures, corrections, compensation, or any balance change made outside the normal earn-and-redeem flow.\n\n---\n\n### Endpoint\n\n```\nPOST https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action/{{custom_action_id}}\n```\n\n`{{custom_action_id}}` identifies the adjustment action configured for your store.\n\n---\n\n### Headers\n\n| Header | Value | Required | Description |\n| --- | --- | --- | --- |\n| `Content-Type` | `application/json` | Yes | The request body must be JSON. Requests sent without it are rejected with `415`. |\n| `x-api-key` | `{{x_api_key}}` | Yes | This will be provided by Flits Team. |\n\n### Optional: idempotency key header\n\nYou can also send the header **`flits-custom-action-idempotency-key`**. It is optional and is not part of the sample request.\n\n| Header | Value | Required | Description |\n| --- | --- | --- | --- |\n| `flits-custom-action-idempotency-key` | Your own unique key, e.g. `order-1001-credit` | No | Makes sure one adjustment is made **only once**, even if the same request is sent again |\n\n**Why use it:**\n\n- **No double adjustments.** If your request times out or your system sends it again, an adjustment that was already made with the same key is **never made again**. Without a key, the same request sent again after 5 minutes adjusts the balance again.\n- **Confirm the adjustment.** Requests with a key return an `adjust_credit_id` token in the response. Pass it to [Verify Adjustment](#verify-adjustment) to check whether the balance was actually changed.\n\n**Rules for the key:**\n\n- 1 to 128 printable ASCII characters, **no spaces**. Anything else is rejected with `400` and nothing is processed.\n- Send it **only as a header**. A key in the request body is ignored.\n- Use a **different key for every adjustment** (for example your order or ticket ID). A key that was already used is never adjusted again in your store, even for another customer or action.\n- A request sent again with the same key is safe: it returns the same `adjust_credit_id`, and the balance changes only once.\n\n---\n\n### Identifying the customer\n\nProvide **any one** of the following at the top level of the body — they are alternatives, not all required:\n\n| Field | Example |\n| --- | --- |\n| `customer_email` | `customer@example.com` |\n| `shopify_customer_id` | `1234567890` |\n| `customer_phone` | `+911234567890` |\n\nIf none is supplied, the request fails with `400`.\n\n---\n\n### Body Parameters\n\nAll adjustment fields live inside the `credit_details` object.\n\n| Field | Type | Required | Description |\n| --- | --- | --- | --- |\n| `credit_value` | number | Yes | How much to adjust. A positive number adds, a negative number deducts. Must be a plain number — see the note below. |\n| `comment_text` | string | Optional | The reason for the adjustment, stored alongside it for your records. |\n| `time_upto` | number | Optional | Number of days after which the adjusted amount expires. Use `-1` so it never expires. Ignored when `expiry_date` is sent. |\n| `expiry_date` | string | Optional | Fixed date on which the adjusted amount expires, as `YYYY-MM-DD` (for example `2027-01-02`). Must be later than today. Takes priority over `time_upto`. See **Expiry** below. |\n| `credit_type` | number | Optional | `1` = Loyalty Points, `2` = Store Credits. Defaults to Loyalty Points when omitted. |\n\n---\n\n### How `credit_value` works\n\n| Goal | Send | Result |\n| --- | --- | --- |\n| Add 20 | `20` | 20 added to the balance |\n| Deduct 20 | `-20` | 20 removed from the balance |\n\n> [!IMPORTANT] Send `credit_value` as a plain number\n> Write `20` — not `\"+20\"` and not `\"20\"`. A `+` prefix or quotes make the value a string: the API still replies `200 OK` but **no adjustment is made**.\n\n---\n\n### Expiry (`expiry_date` or `time_upto`)\n\nYou can make the adjusted amount expire in two ways:\n\n| Field | Example | Meaning |\n| --- | --- | --- |\n| `expiry_date` | `\"2027-01-02\"` | Expires on **2 January 2027**, whenever the adjustment was made. Best for campaigns that end on a fixed date |\n| `time_upto` | `30` | Expires **30 days** after the adjustment |\n| `time_upto` | `-1` | Never expires |\n\n**Which expiry is used.** Flits checks these in order and uses the first one that is set:\n\n1. `expiry_date` in the request\n2. The expiry date set on your adjustment action by the Flits team (if any)\n3. `time_upto` (from the request, or the default of your adjustment action). `-1` or no value means no expiry\n\nSo `time_upto: -1` does **not** remove an expiry date that is set on your adjustment action. Ask the Flits team if you are not sure how your action is set up.\n\n**Rules for `expiry_date`:**\n\n- Date only, in `YYYY-MM-DD` format. A value with a time, such as `2027-01-02 10:00:00`, is not accepted.\n- It must be **later than today** (UTC). Today's date or a past date is not accepted.\n- The amount expires at **midnight (12:00 AM) in your store's time zone** at the start of that date. For example, `2027-01-02` means it can still be used on 1 January and is gone on 2 January.\n- If the expiry date set on your adjustment action has already passed, new adjustments from that action get **no expiry**, unless you send `expiry_date` in the request.\n\n> [!IMPORTANT] An invalid `expiry_date` cancels the adjustment\n> If `expiry_date` is not a valid `YYYY-MM-DD` date, or is today or in the past, **no amount is added or deducted** and the request is not retried. The API still replies `200 OK`, because the date is checked after the request is accepted. Check the balance with [Get Profile](#get-profile) to confirm the adjustment.\n\n> [!IMPORTANT] Custom values must be enabled for your adjustment action\n> The values you send in `credit_details` (including `expiry_date` and `time_upto`) are applied only when custom details are enabled on your adjustment action. Otherwise the action's default values are used and your values are ignored. The Flits team enables this when they set up the action.\n\n---\n\n### Loyalty Points vs Store Credits (`credit_type`)\n\n| Value | Balance adjusted |\n| --- | --- |\n| `1` | Loyalty Points |\n| `2` | Store Credits |\n| omitted | Loyalty Points (default) |\n\n---\n\n### Example Request\n\n```json\n{\n  \"customer_email\": \"customer@example.com\",\n  \"credit_details\": {\n    \"credit_value\": 20,\n    \"comment_text\": \"Goodwill gesture for delayed delivery\",\n    \"time_upto\": -1,\n    \"credit_type\": 1\n  }\n}\n```\n\n**Expire on a fixed date instead:** replace `time_upto` with `expiry_date`:\n\n```json\n{\n  \"customer_email\": \"customer@example.com\",\n  \"credit_details\": {\n    \"credit_value\": 100,\n    \"comment_text\": \"Secret Santa reward\",\n    \"expiry_date\": \"2027-01-02\",\n    \"credit_type\": 1\n  }\n}\n```\n\nHere the customer gets 100 Loyalty Points that expire on 2 January 2027.\n\n**Deduct instead:** set `\"credit_value\": -20`.\n**Adjust Store Credits instead:** set `\"credit_type\": 2`.\n**Identify by Shopify Customer ID instead:** replace `customer_email` with `\"shopify_customer_id\": \"1234567890\"`.\n\n---\n\n> [!IMPORTANT] A `200` response does not confirm the adjustment\n> Only the API key, `Content-Type`, JSON body, and the presence of a customer identifier are checked up front. Everything else is processed asynchronously, so the reply is always the same generic acknowledgement.\n> Confirm the outcome with [Verify Adjustment](#verify-adjustment) (send the idempotency key header to get the `adjust_credit_id` it needs), or by re-reading the balance with [Get Profile](#get-profile).\n\nThat means the API replies `200 OK` even when:\n\n- the customer does not exist, or the email is malformed\n- `credit_value` is missing, empty, `null`, or a non-numeric string\n- `credit_type` or `time_upto` hold values outside the documented range\n- `expiry_date` is not a valid `YYYY-MM-DD` date, or is today or in the past (no adjustment is made)\n\n\n---\n\n### Response\n\n| Request | Response body |\n| --- | --- |\n| Without `flits-custom-action-idempotency-key` | `{\"message\": \"Custom action triggered successfully.\"}` |\n| With `flits-custom-action-idempotency-key` | `{\"adjust_credit_id\": \"<token>\", \"message\": \"Custom action triggered successfully.\"}` |\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `message` | string | Always `Custom action triggered successfully.` The request was accepted for processing |\n| `adjust_credit_id` | string | Only when the idempotency key header was sent. Pass it to [Verify Adjustment](#verify-adjustment) to confirm the adjustment |\n\n---\n\n### Response Scenarios\n\n| Status | Scenario | Description |\n| --- | --- | --- |\n| `200` | Adjustment accepted | The request was accepted for processing. See the note above — this does not guarantee the balance changed. With the idempotency key header, the body also contains `adjust_credit_id`. |\n| `400` | Customer identifier required | None of `customer_email`, `customer_phone`, or `shopify_customer_id` was supplied. |\n| `400` | Body must be a JSON object | The body was valid JSON but not an object (for example an array or a bare string). |\n| `400` | Invalid idempotency key | The `flits-custom-action-idempotency-key` header has spaces, non-ASCII characters, or more than 128 characters. Nothing is processed. |\n| `401` | Invalid API key | The `x-api-key` header is missing, empty, or incorrect. |\n| `415` | Unsupported Media Type | The request was sent without the `Content-Type: application/json` header. |"
               },
               "response": [
                 {
@@ -5830,6 +5830,19 @@
                   }
                 },
                 {
+                  "name": "200 OK — Adjustment Accepted (With Idempotency Key)",
+                  "status": "OK",
+                  "code": 200,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "_postman_previewlanguage": "json",
+                  "body": "{\n  \"adjust_credit_id\": \"eyJpZGVtcG90ZW5jeV9rZXkiOiAib3JkZXItMTAwMS1jcmVkaXQifQ\",\n  \"message\": \"Custom action triggered successfully.\"\n}"
+                },
+                {
                   "name": "400 Bad Request — Customer Identifier Required",
                   "status": "Bad Request",
                   "code": 400,
@@ -5856,6 +5869,19 @@
                   "body": "{\n  \"error\": \"Decrypted body must be a valid JSON object\"\n}"
                 },
                 {
+                  "name": "400 Bad Request — Invalid Idempotency Key",
+                  "status": "Bad Request",
+                  "code": 400,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "_postman_previewlanguage": "json",
+                  "body": "{\n  \"error\": \"flits-custom-action-idempotency-key must be 1-128 printable ASCII characters without spaces\"\n}"
+                },
+                {
                   "name": "401 Unauthorized — Invalid API Key",
                   "status": "Unauthorized",
                   "code": 401,
@@ -5880,6 +5906,320 @@
                   ],
                   "_postman_previewlanguage": "html",
                   "body": "<!doctype html>\n<html lang=en>\n<title>415 Unsupported Media Type</title>\n<h1>Unsupported Media Type</h1>\n<p>Did not attempt to load JSON data because the request Content-Type was not &#39;application/json&#39;.</p>\n"
+                }
+              ]
+            },
+            {
+              "name": "Verify Adjustment",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "x-api-key",
+                    "value": "{{x_api_key}}",
+                    "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                  }
+                ],
+                "url": {
+                  "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                  "protocol": "https",
+                  "host": [
+                    "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                    "lambda-url",
+                    "us-east-2",
+                    "on",
+                    "aws"
+                  ],
+                  "path": [
+                    "custom_action_verify",
+                    "{{adjust_credit_id}}"
+                  ],
+                  "variable": [
+                    {
+                      "key": "adjust_credit_id",
+                      "value": "{{adjust_credit_id}}",
+                      "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                    }
+                  ]
+                },
+                "description": "## Verify Adjustment\n\nChecks whether an adjustment made with [Adjust Points or Credits](#adjust-points-or-credits) has actually been applied to the customer's balance.\n\n[Adjust Points or Credits](#adjust-points-or-credits) always replies `200 OK`, because the adjustment is processed after the request is accepted. Call this API to confirm the result.\n\n> [!IMPORTANT] Send the idempotency key header with the adjustment\n> This API needs the `adjust_credit_id` token, and Adjust Points or Credits returns it **only** when the request includes the `flits-custom-action-idempotency-key` header. See [Adjust Points or Credits](#adjust-points-or-credits).\n\n---\n\n### Endpoint\n\n```\nGET https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}\n```\n\n---\n\n### Headers\n\n| Header | Value | Required | Description |\n| --- | --- | --- | --- |\n| `x-api-key` | `{{x_api_key}}` | Yes | This will be provided by Flits Team. The same key you use for Adjust Points or Credits |\n\n---\n\n### Path Parameters\n\n| Parameter | Type | Required | Description |\n| --- | --- | --- | --- |\n| `adjust_credit_id` | string | Yes | The `adjust_credit_id` from the Adjust Points or Credits response |\n\n---\n\n### How to use it\n\n1. Call [Adjust Points or Credits](#adjust-points-or-credits) with the `flits-custom-action-idempotency-key` header.\n2. Take `adjust_credit_id` from its response.\n3. Call this API with that token.\n4. If `status` is `false`, wait a few seconds and call it again. The adjustment is usually applied within a few seconds.\n\n---\n\n### Response Fields\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `true` when the adjustment was applied. `false` when it was not applied (yet) |\n| `message` | string | `Credits adjusted with id <id>` when applied, `Credits not adjusted` when not |\n| `comment` | string | Only when `status` is `true`. The comment saved with the adjustment |\n\n> [!IMPORTANT] `status: false` can also mean the adjustment was rejected\n> If `status` stays `false`, the adjustment was not made. For example, the `expiry_date` was invalid or in the past, the customer was not found, or a limit was reached. Retrying the verify call will not change that. Check the request and send a new adjustment with a **new** idempotency key.\n\n---\n\n### Response Scenarios\n\n| Status | Body | When |\n| --- | --- | --- |\n| `200` | `\"status\": true` | The adjustment was applied |\n| `200` | `\"status\": false` | Not applied yet, or rejected (see above) |\n| `400` | `{\"error\": \"Verification requires the action to be processed using an idempotency key\"}` | The token is not from a request that used the idempotency key header |\n| `400` | `{\"error\": \"Pass valid details\"}` | The token is not valid |\n| `401` | `{\"error\": \"Invalid API key (access_token)\"}` | `x-api-key` is missing or invalid |\n| `405` | HTML \"Method Not Allowed\" | Any method other than `GET` |\n| `500` | `{\"error\": \"Unable to verify the request right now. Please retry.\"}` | Unexpected server error. Retry after a short delay |\n\n---\n\n### Example Request\n\n```bash\ncurl --location 'https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}' \\\n--header 'x-api-key: {{x_api_key}}'\n```\n\n---\n\n### Example Response\n\n```json\n{\n  \"comment\": \"Goodwill gesture for delayed delivery\",\n  \"message\": \"Credits adjusted with id 734\",\n  \"status\": true\n}\n```\n\n---\n\n## Code Samples\n\n### cURL\n\n```bash\ncurl --location 'https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}' \\\n--header 'x-api-key: {{x_api_key}}'\n```\n\n### JavaScript (Node.js — fetch)\n\n```javascript\nconst apiKey = process.env.FLITS_X_API_KEY;\nconst adjustCreditId = '<adjust_credit_id from Adjust Points or Credits>';\n\n// Check up to 5 times, 3 seconds apart\nfor (let attempt = 1; attempt <= 5; attempt++) {\n  const response = await fetch(\n    `https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/${adjustCreditId}`,\n    { headers: { 'x-api-key': apiKey } }\n  );\n  const data = await response.json();\n  if (data.status) {\n    console.log('Adjustment applied:', data.message);\n    break;\n  }\n  await new Promise((resolve) => setTimeout(resolve, 3000));\n}\n```\n\n### Python (requests)\n\n```python\nimport os, time, requests\n\napi_key = os.environ.get('FLITS_X_API_KEY')\nadjust_credit_id = '<adjust_credit_id from Adjust Points or Credits>'\nurl = f\"https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{adjust_credit_id}\"\n\nfor attempt in range(5):  # check up to 5 times, 3 seconds apart\n    data = requests.get(url, headers={'x-api-key': api_key}).json()\n    if data.get('status'):\n        print('Adjustment applied:', data['message'])\n        break\n    time.sleep(3)\n```\n\n### PHP (cURL)\n\n```php\n$apiKey = getenv('FLITS_X_API_KEY');\n$adjustCreditId = '<adjust_credit_id from Adjust Points or Credits>';\n\n$ch = curl_init(\"https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{$adjustCreditId}\");\ncurl_setopt($ch, CURLOPT_RETURNTRANSFER, true);\ncurl_setopt($ch, CURLOPT_HTTPHEADER, [\"x-api-key: {$apiKey}\"]);\n$response = curl_exec($ch);\ncurl_close($ch);\nprint_r(json_decode($response, true));\n?>\n```\n\n---\n\n### Notes\n\n- Verification works only for adjustments sent with the `flits-custom-action-idempotency-key` header.\n- Sending the same adjustment again with the same key returns the same `adjust_credit_id`, and this API finds the same single adjustment."
+              },
+              "response": [
+                {
+                  "name": "200 OK — Adjustment Applied",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"comment\": \"Goodwill gesture for delayed delivery\",\n  \"message\": \"Credits adjusted with id 734\",\n  \"status\": true\n}"
+                },
+                {
+                  "name": "200 OK — Not Adjusted (Yet)",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"message\": \"Credits not adjusted\",\n  \"status\": false\n}"
+                },
+                {
+                  "name": "400 Bad Request — Idempotency Key Required",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"error\": \"Verification requires the action to be processed using an idempotency key\"\n}"
+                },
+                {
+                  "name": "400 Bad Request — Invalid Token",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"error\": \"Pass valid details\"\n}"
+                },
+                {
+                  "name": "401 Unauthorized — Invalid API Key",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Unauthorized",
+                  "code": 401,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"error\": \"Invalid API key (access_token)\"\n}"
+                },
+                {
+                  "name": "405 Method Not Allowed",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "x-api-key",
+                        "value": "{{x_api_key}}",
+                        "description": "This will be provided by Flits Team. The same key you use for Adjust Points or Credits."
+                      }
+                    ],
+                    "url": {
+                      "raw": "https://l7dwmnkv4xwd2wytgus6eajvbq0xtkli.lambda-url.us-east-2.on.aws/custom_action_verify/{{adjust_credit_id}}",
+                      "protocol": "https",
+                      "host": [
+                        "l7dwmnkv4xwd2wytgus6eajvbq0xtkli",
+                        "lambda-url",
+                        "us-east-2",
+                        "on",
+                        "aws"
+                      ],
+                      "path": [
+                        "custom_action_verify",
+                        "{{adjust_credit_id}}"
+                      ],
+                      "variable": [
+                        {
+                          "key": "adjust_credit_id",
+                          "value": "{{adjust_credit_id}}",
+                          "description": "The adjust_credit_id returned by Adjust Points or Credits."
+                        }
+                      ]
+                    }
+                  },
+                  "status": "Method Not Allowed",
+                  "code": 405,
+                  "_postman_previewlanguage": "html",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/html; charset=utf-8"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>"
                 }
               ]
             }
@@ -7286,7 +7626,7 @@
           "description": "## Customer Profile\n\nThe **Customer Profile** APIs allow merchants to retrieve and manage customer profile information stored in Flits. Use these endpoints to build customer account pages, enable profile editing, and collect birthdate information for birthday reward campaigns.\n\n| API | Description |\n| --- | --- |\n| **Get Profile** | Returns the complete profile for a customer — personal details (name, email, phone, gender, birthdate), loyalty points balance, store credit balance, VIP tier status, and other Flits-specific customer data. |\n| **Update Profile** | Updates one or more customer profile fields. All fields are optional — send only the fields you want to change. Supported fields: `first_name`, `last_name`, `phone`, `birthdate`, `gender`. Changes are synced back to Shopify. |\n| **Add/Update Birthdate** | Saves or updates a customer's birthdate (format: `YYYY-MM-DD`). Send an empty string to clear the birthdate. Used for birthday reward campaigns and personalized loyalty experiences. |\n\nFor other customer dates such as an anniversary or a baby due date, use the [Special Dates](#special-dates) APIs.\n\n---\n\n### Common use cases\n\n- Build a customer account page with full profile information.\n- Allow customers to edit their personal details directly from your storefront.\n- Collect birthdates for birthday reward programs.\n- Sync customer profile data between Flits and external systems.\n\n---\n\n### Validation notes\n\n- **Phone number** — Must match the format expected by Shopify. Duplicate phone numbers across customers return a validation error.\n- **First name** — Maximum 255 characters.\n- **Birthdate** — Must use `YYYY-MM-DD` format. Invalid formats return a validation error.\n- All profile fields are optional for `Update Profile` — partial updates are supported.\n\n---\n\n### Authentication\n\nAll endpoints require a Flits API token. The birthdate endpoint uses `multipart/form-data` with the token in the request body (not the query string).\n\n```\n?token={{flits_token}}   (Get Profile, Update Profile)\n```\n\nRequests are scoped to a store (`{{storeID}}`) and customer (`{{customerID}}`)."
         }
       ],
-      "description": "## Flits Loyalty\n\nThe **Flits Loyalty** by [Flits](https://getflits.com) enables Shopify merchants to integrate a fully-featured customer rewards system into their storefront. This collection covers all endpoints required to power loyalty points (including special date rewards), store credits, referral programs, VIP tiers, and customer profile management on your customer account page.\n\n---\n\n### Overview\n\n| Feature | Description |\n| --- | --- |\n| **Loyalty Points** | Reward customers for purchases, referrals, birthdays, and more |\n| **Store Credits** | Issue and track store credit balances (e.g., from refunds or manual adjustments) |\n| **Referral Program** | Let customers share referral links and earn points for successful referrals, including accepting a referral for a customer who already has an account |\n| **VIP Tiers** | Reward top customers with tiered status, exclusive benefits, and tier activity tracking |\n| **Customer Profile** | Retrieve and manage customer profile information, including birthdate and contact details |\n| **Special Dates** | Reward customers for anniversaries, baby due dates and other custom dates — on adding the date, on the date, or every year |\n| **Balance Adjustment** | Manually add or deduct a customer's loyalty points or store credits, with a recorded reason |\n| **Points Estimation** | Estimate the loyalty points a customer will earn for an order before it is placed |\n| **Localization** | Fetch language-specific UI labels for all loyalty-related sections |\n\n---\n\n### Base URL\n\n```\nhttps://app.getflits.com/api/1\n\n ```\n\nAll requests use the `base_url` variable. Set this in your environment or collection variables.\n\n---\n\n### Authentication\n\nAll endpoints require a **Flits API token** passed as a query parameter:\n\n```\n?token={{flits_token}}\n\n ```\n\n| Variable | Description |\n| --- | --- |\n| `flits_token` | Your Flits API authentication token. This will be provided by Flits team |\n| `storeID` | Your unique Flits store identifier. This will be provided by Flits team. |\n| `customerID` | The ID of the customer making the request |\n| `language_code` | Language code for localized content (e.g., `en`, `fr`, `de`) |\n\n> [!IMPORTANT] Credentials are issued by Flits\n> `flits_token` and `storeID` are provided by the Flits team. Set them in your environment before running any request — calls without a valid token are rejected with `401 Unauthorized`.\n  \n\n---\n\n### Collection Structure\n\n| Folder | Key APIs | Description |\n| --- | --- | --- |\n| **Reward Program** | Get Earn & Redeem Rules, Get Customer Available Spent Rule, Get Customer Points Balance, Get Loyalty Points Activity, Apply Loyalty Points, Get Language Content, Get Special Dates, Save Special Date | Loyalty points — earn & redeem rules, points balance, activity history, redemption, and customer special dates |\n| **Referral** | Get Referral Data, Accept Referral Invitation | Referral program details, referral codes, earned rewards, and accepting a referral for an existing customer |\n| **VIP Tier** | Get Current Tier, Get Customer Benefits, Get Tier Activity | VIP tier status, tier benefits, and tier activity history |\n| **Store Credit** | Get Customer Store Credits Balance, Get Store Credits Activity, Get Customer Available Spent Rule, Apply Store Credit, Get Language Content | Store credit balance, activity history, and redemption |\n| **Balance Adjustment** | Adjust Points or Credits | Manually add or deduct a customer's loyalty points or store credits |\n| **Points Estimation** | Estimate Loyalty Points | Estimate the points a customer will earn for an order before it is placed |\n| **Customer Profile** | Get Profile, Update Profile, Add/Update Birthdate | Customer profile management and birthdate tracking |\n\n---\n\n### Response Codes\n\nAll endpoints follow a consistent response structure:\n\n| Status Code | Meaning |\n| --- | --- |\n| `200 OK` | Request succeeded. Response body contains the requested data. |\n| `400 Bad Request` | A required parameter is missing or has an invalid value. |\n| `401 Unauthorized` | The `token` is missing, expired, or invalid. |\n| `404 Not Found` | The specified `storeID` or `customerID` does not exist. |\n| `500 Internal Server Error` | An unexpected server-side error occurred. |\n\n---\n\n### Quick Setup\n\n1. Open the **Flits** environment.\n2. Set the following variables: `base_url` → `https://app.getflits.com/api/1`, `storeID` → your Flits store ID, `customerID` → the customer’s ID, `flits_token` → your Flits API token, and `language_code` → e.g. `en`.\n3. Select the environment and run any request in the collection.\n    \n\n---\n\n### Resources\n\n- [Flits Website](https://getflits.com)\n    \n\n---\n\n### Rate Limiting\n\n> **Current Status:** No hard rate limits are enforced on this API at this time. \n  \n\nWhile there are no enforced rate limits currently, we recommend following these best practices to ensure stable integrations:\n\n| Recommendation | Details |\n| --- | --- |\n| **Avoid burst requests** | Do not fire multiple requests simultaneously for the same customer in rapid succession |\n| **Cache responses** | Cache balance and rules responses client-side for 30–60 seconds to reduce redundant calls |\n| **Paginate activity feeds** | Use the `page` parameter when fetching activity history instead of loading all records at once |\n| **Retry with backoff** | If you receive a `500` response, wait at least 1–2 seconds before retrying |\n\n> ⚠️ Rate limits may be introduced in future API versions. Monitor the [Flits changelog](https://getflits.com) for updates. \n  \n\n---\n\n### Standard Error Response Format\n\nAll error responses follow a consistent JSON structure:\n\n```json\n{\n  \"status\": false,\n  \"error\": \"A human-readable description of what went wrong\"\n}\n```\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `false` for all error responses |\n| `error` | string | Human-readable error message |\n\n---\n\n### HTTP Status Code Reference\n\n| Code | Name | When It Occurs |\n| --- | --- | --- |\n| `200` | OK | Request succeeded. Response body contains the requested data |\n| `400` | Bad Request | Missing or invalid request parameters (e.g., missing `language_code`, invalid `token` format) |\n| `401` | Unauthorized | The `token` query parameter is missing, expired, or does not match the store |\n| `404` | Not Found | The `storeID` or `customerID` does not exist in the Flits system |\n| `500` | Internal Server Error | An unexpected server-side error occurred. Retry after a short delay |\n\n---\n\n### Troubleshooting Guide\n\n#### ❌ `401 Unauthorized` — Token Issues\n\n**Symptoms:** All requests return `401` regardless of endpoint.\n\n**Checklist:**\n\n1. Verify `flits_token` is set in your active environment (`Flits`)\n2. Confirm the token belongs to the correct store — tokens are store-scoped\n3. Check that the token has not expired or been rotated in your Flits dashboard\n4. Ensure the token is passed as `?token=` in the query string, not as a header\n    \n\n---\n\n#### ❌ `404 Not Found` — Store or Customer Not Found\n\n**Symptoms:** Requests to customer-specific endpoints return `404`.\n\n**Checklist:**\n\n1. Verify `storeID` matches your Flits store identifier exactly (case-sensitive)\n2. Confirm `customerID` is a valid Shopify customer ID associated with your store\n3. Ensure the customer has an active account in Flits (new customers may not be synced yet)\n4. For `Get Language Content`, confirm the store has the Flits Loyalty app installed and active\n    \n\n---\n\n#### ❌ `400 Bad Request` — Missing or Invalid Parameters\n\n**Symptoms:** Specific endpoints return `400` with validation errors.\n\n**Checklist:**\n\n1. For `Get Language Content`: ensure `language_code` is a valid ISO 639-1 code (e.g., `en`, `fr`, `de`)\n2. For `Get Earn & Redeem Rules`: ensure `version=loyalty_update` is included in the query string\n3. For activity endpoints: ensure `page` is a positive integer if provided\n4. Check that no required environment variables are empty — open `Flits` environment and verify all five variables are populated\n    \n\n---\n\n#### ❌ `500 Internal Server Error` — Server-Side Failures\n\n**Symptoms:** Intermittent failures on otherwise valid requests.\n\n**Recommended Actions:**\n\n1. Wait 2–5 seconds and retry the request\n2. Check if the issue is isolated to one endpoint or affects all endpoints\n3. If the issue persists for more than 5 minutes, contact [Flits Support](https://getflits.com)\n4. Include the full request URL (with parameters redacted) and timestamp when reporting\n    \n\n---\n\n#### ❌ \"Could Not Load Examples\" in Documentation\n\n**Symptoms:** Published documentation shows \"Could Not Load Examples\" for some requests.\n\n**Resolution:** All requests in this collection now have saved examples (200 OK, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Server Error). If you still see this error, try refreshing the documentation page or re-publishing the collection.\n\n---\n\n### Environment Setup Checklist\n\nBefore making any requests, ensure all variables are set in the **Flits** environment:\n\n| Variable | Example Value | Description |\n| --- | --- | --- |\n| `base_url` | `https://app.getflits.com/api/1` | Base URL for all API requests |\n| `storeID` | `your-store-id` | Your unique Flits store identifier |\n| `customerID` | `shopify-customer-id` | The Shopify customer ID to query |\n| `flits_token` | `your-api-token` | Your Flits API authentication token |\n| `language_code` | `en` | ISO 639-1 language code for localized content |"
+      "description": "## Flits Loyalty\n\nThe **Flits Loyalty** by [Flits](https://getflits.com) enables Shopify merchants to integrate a fully-featured customer rewards system into their storefront. This collection covers all endpoints required to power loyalty points (including special date rewards), store credits, referral programs, VIP tiers, and customer profile management on your customer account page.\n\n---\n\n### Overview\n\n| Feature | Description |\n| --- | --- |\n| **Loyalty Points** | Reward customers for purchases, referrals, birthdays, and more |\n| **Store Credits** | Issue and track store credit balances (e.g., from refunds or manual adjustments) |\n| **Referral Program** | Let customers share referral links and earn points for successful referrals, including accepting a referral for a customer who already has an account |\n| **VIP Tiers** | Reward top customers with tiered status, exclusive benefits, and tier activity tracking |\n| **Customer Profile** | Retrieve and manage customer profile information, including birthdate and contact details |\n| **Special Dates** | Reward customers for anniversaries, baby due dates and other custom dates — on adding the date, on the date, or every year |\n| **Balance Adjustment** | Manually add or deduct a customer's loyalty points or store credits, with a recorded reason |\n| **Points Estimation** | Estimate the loyalty points a customer will earn for an order before it is placed |\n| **Localization** | Fetch language-specific UI labels for all loyalty-related sections |\n\n---\n\n### Base URL\n\n```\nhttps://app.getflits.com/api/1\n\n ```\n\nAll requests use the `base_url` variable. Set this in your environment or collection variables.\n\n---\n\n### Authentication\n\nAll endpoints require a **Flits API token** passed as a query parameter:\n\n```\n?token={{flits_token}}\n\n ```\n\n| Variable | Description |\n| --- | --- |\n| `flits_token` | Your Flits API authentication token. This will be provided by Flits team |\n| `storeID` | Your unique Flits store identifier. This will be provided by Flits team. |\n| `customerID` | The ID of the customer making the request |\n| `language_code` | Language code for localized content (e.g., `en`, `fr`, `de`) |\n\n> [!IMPORTANT] Credentials are issued by Flits\n> `flits_token` and `storeID` are provided by the Flits team. Set them in your environment before running any request — calls without a valid token are rejected with `401 Unauthorized`.\n  \n\n---\n\n### Collection Structure\n\n| Folder | Key APIs | Description |\n| --- | --- | --- |\n| **Reward Program** | Get Earn & Redeem Rules, Get Customer Available Spent Rule, Get Customer Points Balance, Get Loyalty Points Activity, Apply Loyalty Points, Get Language Content, Get Special Dates, Save Special Date | Loyalty points — earn & redeem rules, points balance, activity history, redemption, and customer special dates |\n| **Referral** | Get Referral Data, Accept Referral Invitation | Referral program details, referral codes, earned rewards, and accepting a referral for an existing customer |\n| **VIP Tier** | Get Current Tier, Get Customer Benefits, Get Tier Activity | VIP tier status, tier benefits, and tier activity history |\n| **Store Credit** | Get Customer Store Credits Balance, Get Store Credits Activity, Get Customer Available Spent Rule, Apply Store Credit, Get Language Content | Store credit balance, activity history, and redemption |\n| **Balance Adjustment** | Adjust Points or Credits, Verify Adjustment | Manually add or deduct a customer's loyalty points or store credits, and confirm the change |\n| **Points Estimation** | Estimate Loyalty Points | Estimate the points a customer will earn for an order before it is placed |\n| **Customer Profile** | Get Profile, Update Profile, Add/Update Birthdate | Customer profile management and birthdate tracking |\n\n---\n\n### Response Codes\n\nAll endpoints follow a consistent response structure:\n\n| Status Code | Meaning |\n| --- | --- |\n| `200 OK` | Request succeeded. Response body contains the requested data. |\n| `400 Bad Request` | A required parameter is missing or has an invalid value. |\n| `401 Unauthorized` | The `token` is missing, expired, or invalid. |\n| `404 Not Found` | The specified `storeID` or `customerID` does not exist. |\n| `500 Internal Server Error` | An unexpected server-side error occurred. |\n\n---\n\n### Quick Setup\n\n1. Open the **Flits** environment.\n2. Set the following variables: `base_url` → `https://app.getflits.com/api/1`, `storeID` → your Flits store ID, `customerID` → the customer’s ID, `flits_token` → your Flits API token, and `language_code` → e.g. `en`.\n3. Select the environment and run any request in the collection.\n    \n\n---\n\n### Resources\n\n- [Flits Website](https://getflits.com)\n    \n\n---\n\n### Rate Limiting\n\n> **Current Status:** No hard rate limits are enforced on this API at this time. \n  \n\nWhile there are no enforced rate limits currently, we recommend following these best practices to ensure stable integrations:\n\n| Recommendation | Details |\n| --- | --- |\n| **Avoid burst requests** | Do not fire multiple requests simultaneously for the same customer in rapid succession |\n| **Cache responses** | Cache balance and rules responses client-side for 30–60 seconds to reduce redundant calls |\n| **Paginate activity feeds** | Use the `page` parameter when fetching activity history instead of loading all records at once |\n| **Retry with backoff** | If you receive a `500` response, wait at least 1–2 seconds before retrying |\n\n> ⚠️ Rate limits may be introduced in future API versions. Monitor the [Flits changelog](https://getflits.com) for updates. \n  \n\n---\n\n### Standard Error Response Format\n\nAll error responses follow a consistent JSON structure:\n\n```json\n{\n  \"status\": false,\n  \"error\": \"A human-readable description of what went wrong\"\n}\n```\n\n| Field | Type | Description |\n| --- | --- | --- |\n| `status` | boolean | `false` for all error responses |\n| `error` | string | Human-readable error message |\n\n---\n\n### HTTP Status Code Reference\n\n| Code | Name | When It Occurs |\n| --- | --- | --- |\n| `200` | OK | Request succeeded. Response body contains the requested data |\n| `400` | Bad Request | Missing or invalid request parameters (e.g., missing `language_code`, invalid `token` format) |\n| `401` | Unauthorized | The `token` query parameter is missing, expired, or does not match the store |\n| `404` | Not Found | The `storeID` or `customerID` does not exist in the Flits system |\n| `500` | Internal Server Error | An unexpected server-side error occurred. Retry after a short delay |\n\n---\n\n### Troubleshooting Guide\n\n#### ❌ `401 Unauthorized` — Token Issues\n\n**Symptoms:** All requests return `401` regardless of endpoint.\n\n**Checklist:**\n\n1. Verify `flits_token` is set in your active environment (`Flits`)\n2. Confirm the token belongs to the correct store — tokens are store-scoped\n3. Check that the token has not expired or been rotated in your Flits dashboard\n4. Ensure the token is passed as `?token=` in the query string, not as a header\n    \n\n---\n\n#### ❌ `404 Not Found` — Store or Customer Not Found\n\n**Symptoms:** Requests to customer-specific endpoints return `404`.\n\n**Checklist:**\n\n1. Verify `storeID` matches your Flits store identifier exactly (case-sensitive)\n2. Confirm `customerID` is a valid Shopify customer ID associated with your store\n3. Ensure the customer has an active account in Flits (new customers may not be synced yet)\n4. For `Get Language Content`, confirm the store has the Flits Loyalty app installed and active\n    \n\n---\n\n#### ❌ `400 Bad Request` — Missing or Invalid Parameters\n\n**Symptoms:** Specific endpoints return `400` with validation errors.\n\n**Checklist:**\n\n1. For `Get Language Content`: ensure `language_code` is a valid ISO 639-1 code (e.g., `en`, `fr`, `de`)\n2. For `Get Earn & Redeem Rules`: ensure `version=loyalty_update` is included in the query string\n3. For activity endpoints: ensure `page` is a positive integer if provided\n4. Check that no required environment variables are empty — open `Flits` environment and verify all five variables are populated\n    \n\n---\n\n#### ❌ `500 Internal Server Error` — Server-Side Failures\n\n**Symptoms:** Intermittent failures on otherwise valid requests.\n\n**Recommended Actions:**\n\n1. Wait 2–5 seconds and retry the request\n2. Check if the issue is isolated to one endpoint or affects all endpoints\n3. If the issue persists for more than 5 minutes, contact [Flits Support](https://getflits.com)\n4. Include the full request URL (with parameters redacted) and timestamp when reporting\n    \n\n---\n\n#### ❌ \"Could Not Load Examples\" in Documentation\n\n**Symptoms:** Published documentation shows \"Could Not Load Examples\" for some requests.\n\n**Resolution:** All requests in this collection now have saved examples (200 OK, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Server Error). If you still see this error, try refreshing the documentation page or re-publishing the collection.\n\n---\n\n### Environment Setup Checklist\n\nBefore making any requests, ensure all variables are set in the **Flits** environment:\n\n| Variable | Example Value | Description |\n| --- | --- | --- |\n| `base_url` | `https://app.getflits.com/api/1` | Base URL for all API requests |\n| `storeID` | `your-store-id` | Your unique Flits store identifier |\n| `customerID` | `shopify-customer-id` | The Shopify customer ID to query |\n| `flits_token` | `your-api-token` | Your Flits API authentication token |\n| `language_code` | `en` | ISO 639-1 language code for localized content |"
     },
     {
       "name": "Flits Wishlist",
@@ -16320,6 +16660,12 @@
       "value": "",
       "type": "string",
       "description": "Special date to save, YYYY-MM-DD"
+    },
+    {
+      "key": "adjust_credit_id",
+      "value": "",
+      "type": "string",
+      "description": "Token returned by Adjust Points or Credits when the idempotency key header is sent"
     }
   ]
 }
